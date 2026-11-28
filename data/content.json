@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-11-28T10:16:21+00:00",
+  "updated_at": "2026-11-28T18:25:27+00:00",
   "news": [
+    {
+      "id": "2b46ce4b34b715320c38a1",
+      "title": "Sky still the limit for Wrexham - Parkin",
+      "summary": "Departing assistant manager Steve Parkin believes the sky is the limit for Wrexham as he leaves the Championship club following 292 matches in the dugout.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7v21l9mgpzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-11-28T18:11:38+00:00",
+      "category": "Transfers"
+    },
     {
       "id": "c7791fc7d1869a2c53f35c",
       "title": "Wrexham AFC",
@@ -29,12 +38,12 @@
       "category": "Matches"
     },
     {
-      "id": "06f8eafe6e509c90c5cb44",
-      "title": "Adran Premier: Aber beat Swansea for first win of season",
-      "summary": "Cardiff earn derby victory over Swansea, leaders Wrexham win again and The New Saints are held in the Adran Premier.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmp3e4k1z2yqo?at_medium=RSS&at_campaign=rss",
+      "id": "330e1d7784ab4119510a22",
+      "title": "Thomason's heart typifies Wrexham - Parkinson",
+      "summary": "Phil Parkinson says match-winner George Thomason's \"heart\" typifies what Wrexham want after the midfielder's crucial goal at Lincoln City.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9p83ky012vvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Welsh Football",
-      "published": "2026-11-22T17:56:24+00:00",
+      "published": "2026-11-21T17:54:07+00:00",
       "category": "Matches"
     },
     {
@@ -139,6 +148,16 @@
   ],
   "videos": [
     {
+      "video_id": "2BjBQRdbk8U",
+      "title": "Wrexham Match Day Live - Wrexham vs Portsmouth",
+      "published": "2026-11-28T17:51:32+00:00"
+    },
+    {
+      "video_id": "bhdSBt6Mw34",
+      "title": "HOT TAKE | Wrexham v Portsmouth",
+      "published": "2026-11-28T17:15:59+00:00"
+    },
+    {
       "video_id": "XSJkU1hLknw",
       "title": "TRIPLE A | Bristol City vs Wrexham AFC",
       "published": "2026-11-27T18:35:11+00:00"
@@ -202,22 +221,12 @@
       "video_id": "yR-d-WnmAXs",
       "title": "HIGHLIGHTS | Lincoln City vs Wrexham AFC",
       "published": "2026-11-22T00:00:12+00:00"
-    },
-    {
-      "video_id": "sYPjlCB1Bk4",
-      "title": "INTERVIEW | George Thomason after Lincoln City",
-      "published": "2026-11-21T18:06:22+00:00"
-    },
-    {
-      "video_id": "SeSfhty9xcM",
-      "title": "INTERVIEW | Phil Parkinson after Lincoln City",
-      "published": "2026-11-21T18:06:03+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (5 relevant items)",
-    "BBC Sport Championship": "OK (1 relevant items)",
+    "BBC Welsh Football": "OK (6 relevant items)",
+    "BBC Sport Championship": "OK (0 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
     "Wrexham AFC YouTube": "OK (15 relevant items)"
