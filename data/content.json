@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-11-29T16:29:13+00:00",
+  "updated_at": "2026-11-29T22:52:05+00:00",
   "news": [
+    {
+      "id": "eca4e46bbf32310a18106f",
+      "title": "Anthony Patterson shares intriguing Callum Doyle training-ground insight after Wrexham win",
+      "summary": "The hard work behind the scenes is paying off for Callum Doyle 👏",
+      "url": "https://www.wrexhamreds.com/news/anthony-patterson-shares-intriguing-callum-doyle-training-ground-insight/",
+      "source": "Wrexham Reds",
+      "published": "2026-11-29T16:48:00+00:00",
+      "category": "Matches"
+    },
+    {
+      "id": "fbe2aad5139e0daf1a7ebd",
+      "title": "Cardiff hit eight without reply against Aberystwyth",
+      "summary": "Cardiff City win big, with TNS, Wrexham and Cardiff Met also tasting success on Sunday in the Adran Premier.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5dj1zv0dk0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-11-29T16:41:58+00:00",
+      "category": "Matches"
+    },
     {
       "id": "a3c0b3c8c581ec44122179",
       "title": "Anthony Patterson reveals the foundation behind Wrexham’s improved form",
@@ -117,18 +135,14 @@
       "source": "Wrexham Reds",
       "published": "2026-10-22T14:22:41+00:00",
       "category": "Club"
-    },
-    {
-      "id": "ab6635968d54850656c3e9",
-      "title": "Paul Mullin reveals the Wrexham promotion memory that still means more than any other moment",
-      "summary": "❤️ Paul Mullin has enjoyed some incredible Wrexham moments, but there's one night he says will never be beaten.",
-      "url": "https://www.wrexhamreds.com/news/paul-mullin-reveals-the-wrexham-promotion-memory-that-still-means-more-than-any-other-moment/",
-      "source": "Wrexham Reds",
-      "published": "2026-10-22T07:52:25+00:00",
-      "category": "Club"
     }
   ],
   "videos": [
+    {
+      "video_id": "S5crIYZcn9U",
+      "title": "HOT TAKE | Wrexham v Swansea City",
+      "published": "2026-11-29T17:07:03+00:00"
+    },
     {
       "video_id": "ZFk6jmqW8-4",
       "title": "HIGHLIGHTS | Wrexham AFC vs Portsmouth",
@@ -198,18 +212,13 @@
       "video_id": "YYLSMGMMipk",
       "title": "INTERVIEW | Phil Parkinson after Bristol City",
       "published": "2026-11-24T23:14:09+00:00"
-    },
-    {
-      "video_id": "8UDTrTIpfOo",
-      "title": "HOT TAKE | Bristol City v Wrexham",
-      "published": "2026-11-24T22:05:00+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (4 relevant items)",
+    "BBC Welsh Football": "OK (5 relevant items)",
     "BBC Sport Championship": "OK (1 relevant items)",
-    "BBC Sport": "OK (1 relevant items)",
+    "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
     "Wrexham AFC YouTube": "OK (15 relevant items)"
   }
