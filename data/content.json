@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-11-30T04:08:27+00:00",
+  "updated_at": "2026-11-30T16:06:13+00:00",
   "news": [
+    {
+      "id": "ccd43e68209d9937529ad1",
+      "title": "Wrexham are outperforming every Championship club in one defensive statistic",
+      "summary": "A brilliant month for the Reds, and one statistic really stands out. 👏",
+      "url": "https://www.wrexhamreds.com/features/wrexham-are-outperforming-every-championship-club/",
+      "source": "Wrexham Reds",
+      "published": "2026-11-30T15:48:19+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "676eec4e6261af9311deb9",
+      "title": "Much change and more key calls to come for Wrexham",
+      "summary": "Wrexham are navigating their way through a significant period of change off the pitch as they continue their bid to reach the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm62p50e85p8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-11-30T12:23:00+00:00",
+      "category": "Transfers"
+    },
+    {
+      "id": "999fda50a4bd2407dd5a18",
+      "title": "Wrexham players make special gesture to Lili Jones after she breaks club appearance record",
+      "summary": "From lifelong supporter to record appearance maker at just 21. Some achievement, Lili! 👏",
+      "url": "https://www.wrexhamreds.com/news/wrexham-players-make-special-gesture-to-lili-jones-after-she-breaks-club-appearance-record/",
+      "source": "Wrexham Reds",
+      "published": "2026-11-30T07:45:00+00:00",
+      "category": "Players"
+    },
+    {
+      "id": "a4eea66b2ceb1e0b30803f",
+      "title": "Paul Mullin achieves impressive League Two feat just five months after leaving Wrexham",
+      "summary": "Super Paul Mullin doing Super Paul Mullin things ❤️",
+      "url": "https://www.wrexhamreds.com/news/latest-paul-mullin-achieves-impressive-league-two-feat/",
+      "source": "Wrexham Reds",
+      "published": "2026-11-30T07:08:32+00:00",
+      "category": "Club"
+    },
     {
       "id": "eca4e46bbf32310a18106f",
       "title": "Anthony Patterson shares intriguing Callum Doyle training-ground insight after Wrexham win",
@@ -108,36 +144,19 @@
       "source": "Wrexham Reds",
       "published": "2026-10-22T15:02:33+00:00",
       "category": "Matches"
-    },
-    {
-      "id": "a29cc73618c6afd8c3927e",
-      "title": "Phil Parkinson gives fresh Wrexham injury update on Ben Sheaf and Max Cleworth",
-      "summary": "🔴⚪ Phil Parkinson has provided an update on Ben Sheaf and Max Cleworth ahead of Wrexham's next Championship fixture.",
-      "url": "https://www.wrexhamreds.com/news/phil-parkinson-gives-fresh-wrexham-injury-update-on-ben-sheaf-and-max-cleworth/",
-      "source": "Wrexham Reds",
-      "published": "2026-10-22T14:56:08+00:00",
-      "category": "Injuries"
-    },
-    {
-      "id": "90ffc1009feda3ebf81f1a",
-      "title": "Why 22nd October will ALWAYS hold a special place in the history of Wrexham AFC and Welsh football",
-      "summary": "We look at why 22 October will always be a special date for Wrexham supporters",
-      "url": "https://www.wrexhamreds.com/features/why-22nd-october-will-always-hold-a-special-place-in-the-history-of-wrexham-afc-and-welsh-football/",
-      "source": "Wrexham Reds",
-      "published": "2026-10-22T14:41:04+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "53a13651662f257ec34dea",
-      "title": "Phil Parkinson reaches remarkable Wrexham milestone with home victory against PNE",
-      "summary": "A difficult week, a big response and a remarkable milestone now reached for Parky 🔴⚪",
-      "url": "https://www.wrexhamreds.com/features/phil-parkinson-reaches-remarkable-wrexham-milestone-with-home-victory-against-pne/",
-      "source": "Wrexham Reds",
-      "published": "2026-10-22T14:22:41+00:00",
-      "category": "Club"
     }
   ],
   "videos": [
+    {
+      "video_id": "-SGLmCo3K0o",
+      "title": "INTERVIEW | Jenny Sugarman after Swansea City",
+      "published": "2026-11-30T14:28:14+00:00"
+    },
+    {
+      "video_id": "2s8o_uXPNd0",
+      "title": "HIGHLIGHTS | Wrexham AFC Women vs Swansea City",
+      "published": "2026-11-30T10:37:19+00:00"
+    },
     {
       "video_id": "S5crIYZcn9U",
       "title": "HOT TAKE | Wrexham v Swansea City",
@@ -202,22 +221,12 @@
       "video_id": "E5ir5dMSomI",
       "title": "HIGHLIGHTS | Bristol City vs Wrexham AFC",
       "published": "2026-11-25T00:00:32+00:00"
-    },
-    {
-      "video_id": "JSeZFotHYR8",
-      "title": "INTERVIEW | Joe Worrall after Bristol City",
-      "published": "2026-11-24T23:16:47+00:00"
-    },
-    {
-      "video_id": "YYLSMGMMipk",
-      "title": "INTERVIEW | Phil Parkinson after Bristol City",
-      "published": "2026-11-24T23:14:09+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (5 relevant items)",
-    "BBC Sport Championship": "OK (1 relevant items)",
+    "BBC Welsh Football": "OK (6 relevant items)",
+    "BBC Sport Championship": "OK (0 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
     "Wrexham AFC YouTube": "OK (15 relevant items)"
