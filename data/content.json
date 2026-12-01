@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-11-30T16:06:13+00:00",
+  "updated_at": "2026-12-01T06:48:24+00:00",
   "news": [
+    {
+      "id": "cfb87c6446917af08b9424",
+      "title": "Wrexham fans admit they got Joe Worrall wrong after what he did against Portsmouth",
+      "summary": "What a turnaround from that debut at West Ham. Fair play, Joe! 👏",
+      "url": "https://www.wrexhamreds.com/features/latest-wrexham-fans-admit-they-got-joe-worrall-wrong/",
+      "source": "Wrexham Reds",
+      "published": "2026-11-30T17:30:00+00:00",
+      "category": "Club"
+    },
     {
       "id": "ccd43e68209d9937529ad1",
       "title": "Wrexham are outperforming every Championship club in one defensive statistic",
@@ -135,15 +144,6 @@
       "source": "Wrexham Reds",
       "published": "2026-10-23T07:08:19+00:00",
       "category": "Players"
-    },
-    {
-      "id": "1aad472d1e23782dd8e854",
-      "title": "WATCH: Last time Wrexham travelled to Ewood Park, Rathbone scored this screamer",
-      "summary": "Last time Wrexham travelled to Ewood Park, Rathbone produced this absolute screamer! 😍🔴⚪",
-      "url": "https://www.wrexhamreds.com/match-coverage/last-time-wrexham-travelled-to-ewood-park-rathbone-scored-this-screamer/",
-      "source": "Wrexham Reds",
-      "published": "2026-10-22T15:02:33+00:00",
-      "category": "Matches"
     }
   ],
   "videos": [
