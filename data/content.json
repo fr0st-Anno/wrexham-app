@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-01T06:48:24+00:00",
+  "updated_at": "2026-12-02T04:19:21+00:00",
   "news": [
+    {
+      "id": "f687aae647b3a829811835",
+      "title": "Josh Windass injury update as Phil Parkinson faces difficult decision over Wrexham return",
+      "summary": "Wrexham have really missed him this season. 😔 But getting this decision right could be crucial for Wrexham.",
+      "url": "https://www.wrexhamreds.com/news/latest-josh-windass-injury-update-phil-parkinson-wrexham-return/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-01T17:30:00+00:00",
+      "category": "Injuries"
+    },
+    {
+      "id": "13c88da1fee4ec191f47ea",
+      "title": "Two photos taken 366 days apart show remarkable progress on Wrexham’s new Kop stand",
+      "summary": "366 days apart. Just look at the difference! 😍",
+      "url": "https://www.wrexhamreds.com/features/latest-two-photos-taken-366-days-apart-show-remarkable-progres/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-01T15:20:17+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "a3d1fe06b4a4b6d647d468",
+      "title": "Wrexham’s November goalscoring charts reveal a surprising trend Phil Parkinson cannot ignore",
+      "summary": "An interesting pattern has emerged from Wrexham's November goalscoring charts. 👀",
+      "url": "https://www.wrexhamreds.com/features/latest-wrexhams-november-goalscoring-charts/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-01T10:00:00+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "51bffa6e2618807d43163e",
+      "title": "Wrexham striker moves closer to World Cup dream in Brazil",
+      "summary": "She spoke about this ambition when she signed for Wrexham in July. Now Jamaica have qualified. 🔴",
+      "url": "https://www.wrexhamreds.com/news/latest-wrexham-striker-world-cup-dream/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-01T07:00:00+00:00",
+      "category": "Transfers"
+    },
     {
       "id": "cfb87c6446917af08b9424",
       "title": "Wrexham fans admit they got Joe Worrall wrong after what he did against Portsmouth",
@@ -74,24 +110,6 @@
       "category": "Club"
     },
     {
-      "id": "4a917373664284e4c9859c",
-      "title": "Wrexham player ratings vs Portsmouth as four defensive stars impress in Championship win",
-      "summary": "Three points and a clean sheet. Some impressive ratings for Wrexham's defenders!",
-      "url": "https://www.wrexhamreds.com/match-coverage/wrexham-player-ratings-vs-portsmouth-as-four-defensive-stars-impress-in-championship-win/",
-      "source": "Wrexham Reds",
-      "published": "2026-11-29T09:30:00+00:00",
-      "category": "Matches"
-    },
-    {
-      "id": "21c4d682c7960b4d715465",
-      "title": "Steve Parkin’s incredible Wrexham career in numbers as assistant manager bids farewell",
-      "summary": "292 games later.. We look at the numbers behind Parkin's Wrexham Career. And what a journey it’s been! ❤️",
-      "url": "https://www.wrexhamreds.com/news/latest-steve-parlateskins-incredible-wrexham-career/",
-      "source": "Wrexham Reds",
-      "published": "2026-11-29T09:22:21+00:00",
-      "category": "Club"
-    },
-    {
       "id": "2b46ce4b34b715320c38a1",
       "title": "Sky still the limit for Wrexham - Parkin",
       "summary": "Departing assistant manager Steve Parkin believes the sky is the limit for Wrexham as he leaves the Championship club following 292 matches in the dugout.",
@@ -126,27 +144,19 @@
       "source": "BBC Welsh Football",
       "published": "2026-11-10T04:13:48+00:00",
       "category": "Injuries"
-    },
-    {
-      "id": "345cffb6dbd800a8bd7c1a",
-      "title": "Met Office issues warning to 2,234 Wrexham fans travelling to Blackburn as second storm approaches",
-      "summary": "Wrexham supporters heading to Blackburn Rovers face an unsettled weather outlook after the Met Office issued wind warnings",
-      "url": "https://www.wrexhamreds.com/news/met-office-issues-warning-to-wrexham-fans-travelling-to-blackburn-as-second-storm-approaches/",
-      "source": "Wrexham Reds",
-      "published": "2026-10-23T08:05:17+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "4ea460e78ea5874461b848",
-      "title": "Parkinson has found an answer with 3-4-1-2, now Blackburn will test his conviction",
-      "summary": "🔴 Two strikers, two goals and plenty to think about. Should Parky stick with the 3-4-1-2 at Ewood Park?",
-      "url": "https://www.wrexhamreds.com/features/parkinson-has-found-an-answer-with-3-4-1-2-now-blackburn-will-test-his-conviction/",
-      "source": "Wrexham Reds",
-      "published": "2026-10-23T07:08:19+00:00",
-      "category": "Players"
     }
   ],
   "videos": [
+    {
+      "video_id": "gCU28BFsqgo",
+      "title": "Triple A | Wrexham AFC vs Portsmouth",
+      "published": "2026-12-01T20:08:01+00:00"
+    },
+    {
+      "video_id": "I5-S4rkcMQI",
+      "title": "Den Perry Did It! Actor/Comedian Ted Robbins joins Matchday Live",
+      "published": "2026-12-01T16:45:26+00:00"
+    },
     {
       "video_id": "-SGLmCo3K0o",
       "title": "INTERVIEW | Jenny Sugarman after Swansea City",
@@ -211,16 +221,6 @@
       "video_id": "jfl3dIKhjtk",
       "title": "INTERVIEW | Steve Parkin reflects on his time at Wrexham AFC and stepping down as Assistant Manager",
       "published": "2026-11-26T20:20:08+00:00"
-    },
-    {
-      "video_id": "yqNQUhe80V4",
-      "title": "PRESS CONFERENCE | Steve Parkin ahead of Portsmouth",
-      "published": "2026-11-26T14:36:03+00:00"
-    },
-    {
-      "video_id": "E5ir5dMSomI",
-      "title": "HIGHLIGHTS | Bristol City vs Wrexham AFC",
-      "published": "2026-11-25T00:00:32+00:00"
     }
   ],
   "sources": {
