@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-02T04:19:21+00:00",
+  "updated_at": "2026-12-03T04:15:23+00:00",
   "news": [
+    {
+      "id": "b7b71ca05a9de0d3d0caa7",
+      "title": "Wrexham’s goalscoring numbers offer a different perspective on calls for a January striker",
+      "summary": "The numbers make for interesting reading. Do we need another striker in January? 🤔",
+      "url": "https://www.wrexhamreds.com/transfers/the-numbers-behind-wrexhams-january-striker-debate/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-02T17:37:00+00:00",
+      "category": "Players"
+    },
+    {
+      "id": "7c0e44b0a2ad3489897d7a",
+      "title": "Paul Mullin’s League Two goalscoring record is even more impressive than Wrexham fans realise",
+      "summary": "The numbers make Mullin's achievements this season even more impressive 👏",
+      "url": "https://www.wrexhamreds.com/news/paul-mullins-league-two-goalscoring-record-is-even-more-impressive-than-wrexham-fans-realise/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-02T16:00:00+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "f4406610d559c051c26ed8",
+      "title": "Jenny Sugarman makes exciting Lili Jones admission after Wrexham star breaks club record",
+      "summary": "A record appearance holder at just 21 and Jenny Sugarman believes there's even more to come. ❤️",
+      "url": "https://www.wrexhamreds.com/news/latest-jenny-sugarman-makes-exciting-lili-jones-admission/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-02T12:00:00+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "281c4d602f1c93430962a2",
+      "title": "Wrexham Women are rewriting the Adran Premier record books",
+      "summary": "Something special is happening with Wrexham Women this season. 👏",
+      "url": "https://www.wrexhamreds.com/news/latest-wrexham-women-rewrite-adran-premier-records/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-02T07:00:00+00:00",
+      "category": "Club"
+    },
     {
       "id": "f687aae647b3a829811835",
       "title": "Josh Windass injury update as Phil Parkinson faces difficult decision over Wrexham return",
@@ -65,33 +101,6 @@
       "category": "Transfers"
     },
     {
-      "id": "999fda50a4bd2407dd5a18",
-      "title": "Wrexham players make special gesture to Lili Jones after she breaks club appearance record",
-      "summary": "From lifelong supporter to record appearance maker at just 21. Some achievement, Lili! 👏",
-      "url": "https://www.wrexhamreds.com/news/wrexham-players-make-special-gesture-to-lili-jones-after-she-breaks-club-appearance-record/",
-      "source": "Wrexham Reds",
-      "published": "2026-11-30T07:45:00+00:00",
-      "category": "Players"
-    },
-    {
-      "id": "a4eea66b2ceb1e0b30803f",
-      "title": "Paul Mullin achieves impressive League Two feat just five months after leaving Wrexham",
-      "summary": "Super Paul Mullin doing Super Paul Mullin things ❤️",
-      "url": "https://www.wrexhamreds.com/news/latest-paul-mullin-achieves-impressive-league-two-feat/",
-      "source": "Wrexham Reds",
-      "published": "2026-11-30T07:08:32+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "eca4e46bbf32310a18106f",
-      "title": "Anthony Patterson shares intriguing Callum Doyle training-ground insight after Wrexham win",
-      "summary": "The hard work behind the scenes is paying off for Callum Doyle 👏",
-      "url": "https://www.wrexhamreds.com/news/anthony-patterson-shares-intriguing-callum-doyle-training-ground-insight/",
-      "source": "Wrexham Reds",
-      "published": "2026-11-29T16:48:00+00:00",
-      "category": "Matches"
-    },
-    {
       "id": "fbe2aad5139e0daf1a7ebd",
       "title": "Cardiff hit eight without reply against Aberystwyth",
       "summary": "Cardiff City win big, with TNS, Wrexham and Cardiff Met also tasting success on Sunday in the Adran Premier.",
@@ -99,15 +108,6 @@
       "source": "BBC Welsh Football",
       "published": "2026-11-29T16:41:58+00:00",
       "category": "Matches"
-    },
-    {
-      "id": "a3c0b3c8c581ec44122179",
-      "title": "Anthony Patterson reveals the foundation behind Wrexham’s improved form",
-      "summary": "Five unbeaten. Three clean sheets. Patterson's verdict on the lads in front of him is spot on🔴",
-      "url": "https://www.wrexhamreds.com/news/latest-anthony-patterson-reveals-the-foundation/",
-      "source": "Wrexham Reds",
-      "published": "2026-11-29T13:39:16+00:00",
-      "category": "Club"
     },
     {
       "id": "2b46ce4b34b715320c38a1",
@@ -147,6 +147,11 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "_WCWnkWdymA",
+      "title": "FEATURE | Lili Jones breaks Women's all-time appearance record 💫",
+      "published": "2026-12-02T17:00:12+00:00"
+    },
     {
       "video_id": "gCU28BFsqgo",
       "title": "Triple A | Wrexham AFC vs Portsmouth",
@@ -216,11 +221,6 @@
       "video_id": "r2hO5FD3WVk",
       "title": "PRESS CONFERENCE | Matty James ahead of Portsmouth",
       "published": "2026-11-27T14:49:39+00:00"
-    },
-    {
-      "video_id": "jfl3dIKhjtk",
-      "title": "INTERVIEW | Steve Parkin reflects on his time at Wrexham AFC and stepping down as Assistant Manager",
-      "published": "2026-11-26T20:20:08+00:00"
     }
   ],
   "sources": {
