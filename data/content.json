@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-03T04:15:23+00:00",
+  "updated_at": "2026-12-04T05:31:45+00:00",
   "news": [
+    {
+      "id": "f29539038849bc494e1338",
+      "title": "Euro Leagues",
+      "summary": "Could Bayern lose the Bundesliga title this season, and who are the 'French Wrexham'?",
+      "url": "https://www.bbc.co.uk/sounds/play/p0prct0v?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published": "2026-12-03T22:07:00+00:00",
+      "category": "Matches"
+    },
+    {
+      "id": "954a14ef670d61db91f2bd",
+      "title": "Phil Parkinson confirms January transfer talks as Wrexham’s injury problems continue to mount",
+      "summary": "January can't come soon enough! Parkinson has already held talks over strengthening the squad. 👀🔴",
+      "url": "https://www.wrexhamreds.com/transfers/latest-phil-parkinson-confirms-january-transfer-talks/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-03T19:41:53+00:00",
+      "category": "Injuries"
+    },
+    {
+      "id": "c397500c17bf0794041069",
+      "title": "Oliver Rathbone is giving Phil Parkinson exactly what Wrexham need in the Championship",
+      "summary": "Rathbone is showing exactly why Phil Parkinson rates him so highly. His Championship numbers tell a fascinating story. 👀",
+      "url": "https://www.wrexhamreds.com/news/latest-ollie-rathbone-stats/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-03T17:00:00+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "257155fb177f29c17e9dcb",
+      "title": "Andy Morrell spots what Phil Parkinson has got right during Wrexham’s unbeaten November",
+      "summary": "Three clean sheets and 11 points. Parkinson is getting something right. 🔴",
+      "url": "https://www.wrexhamreds.com/news/latest-parkinsons-settled-back-three/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-03T15:00:00+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "d826bf82694bce692b1aec",
+      "title": "Wrexham dealt double blow but Broadhead in training",
+      "summary": "Callum O'Hare and Josh Windass suffer injury setbacks, but Wrexham are set to be boosted by Wales international Nathan Broadhead's return.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqj3kve1282yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-03T13:56:05+00:00",
+      "category": "Injuries"
+    },
+    {
+      "id": "36e43f5ad2cd6fc3608949",
+      "title": "Arthur Okonkwo’s season at Charlton has taken a turn as Anthony Patterson settles at Wrexham",
+      "summary": "Things have changed quite a bit for both goalkeepers since August. 👀",
+      "url": "https://www.wrexhamreds.com/news/arthur-okonkwos-season-at-charlton-has-taken-a-turn-as-anthony-patterson-settles-at-wrexham/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-03T07:00:00+00:00",
+      "category": "Players"
+    },
     {
       "id": "b7b71ca05a9de0d3d0caa7",
       "title": "Wrexham’s goalscoring numbers offer a different perspective on calls for a January striker",
@@ -53,42 +107,6 @@
       "url": "https://www.wrexhamreds.com/features/latest-two-photos-taken-366-days-apart-show-remarkable-progres/",
       "source": "Wrexham Reds",
       "published": "2026-12-01T15:20:17+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "a3d1fe06b4a4b6d647d468",
-      "title": "Wrexham’s November goalscoring charts reveal a surprising trend Phil Parkinson cannot ignore",
-      "summary": "An interesting pattern has emerged from Wrexham's November goalscoring charts. 👀",
-      "url": "https://www.wrexhamreds.com/features/latest-wrexhams-november-goalscoring-charts/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-01T10:00:00+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "51bffa6e2618807d43163e",
-      "title": "Wrexham striker moves closer to World Cup dream in Brazil",
-      "summary": "She spoke about this ambition when she signed for Wrexham in July. Now Jamaica have qualified. 🔴",
-      "url": "https://www.wrexhamreds.com/news/latest-wrexham-striker-world-cup-dream/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-01T07:00:00+00:00",
-      "category": "Transfers"
-    },
-    {
-      "id": "cfb87c6446917af08b9424",
-      "title": "Wrexham fans admit they got Joe Worrall wrong after what he did against Portsmouth",
-      "summary": "What a turnaround from that debut at West Ham. Fair play, Joe! 👏",
-      "url": "https://www.wrexhamreds.com/features/latest-wrexham-fans-admit-they-got-joe-worrall-wrong/",
-      "source": "Wrexham Reds",
-      "published": "2026-11-30T17:30:00+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "ccd43e68209d9937529ad1",
-      "title": "Wrexham are outperforming every Championship club in one defensive statistic",
-      "summary": "A brilliant month for the Reds, and one statistic really stands out. 👏",
-      "url": "https://www.wrexhamreds.com/features/wrexham-are-outperforming-every-championship-club/",
-      "source": "Wrexham Reds",
-      "published": "2026-11-30T15:48:19+00:00",
       "category": "Club"
     },
     {
@@ -147,6 +165,11 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "9Vzr7WuenxQ",
+      "title": "PRESS CONFERENCE | Phil Parkinson ahead of Norwich City",
+      "published": "2026-12-03T15:08:23+00:00"
+    },
     {
       "video_id": "_WCWnkWdymA",
       "title": "FEATURE | Lili Jones breaks Women's all-time appearance record 💫",
@@ -216,18 +239,13 @@
       "video_id": "XSJkU1hLknw",
       "title": "TRIPLE A | Bristol City vs Wrexham AFC",
       "published": "2026-11-27T18:35:11+00:00"
-    },
-    {
-      "video_id": "r2hO5FD3WVk",
-      "title": "PRESS CONFERENCE | Matty James ahead of Portsmouth",
-      "published": "2026-11-27T14:49:39+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (6 relevant items)",
-    "BBC Sport Championship": "OK (0 relevant items)",
-    "BBC Sport": "OK (0 relevant items)",
+    "BBC Welsh Football": "OK (7 relevant items)",
+    "BBC Sport Championship": "OK (1 relevant items)",
+    "BBC Sport": "OK (1 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
     "Wrexham AFC YouTube": "OK (15 relevant items)"
   }
