@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-04T14:05:32+00:00",
+  "updated_at": "2026-12-04T21:59:16+00:00",
   "news": [
+    {
+      "id": "0316ffbc6ec2902039f6d5",
+      "title": "Steve Nickson faces his first major Wrexham transfer challenge after Phil Parkinson’s injury update",
+      "summary": "Time for Steve Nickson to show what he can bring to Wrexham. A big January awaits. 👀🔴",
+      "url": "https://www.wrexhamreds.com/features/latest-steve-nicksons-january-challenge/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-04T19:00:00+00:00",
+      "category": "Injuries"
+    },
+    {
+      "id": "51bd80e3f47a78dd981968",
+      "title": "Phil Parkinson confirms Callum O’Hare injury blow",
+      "summary": "Gutted for Callum O'Hare. A massive blow for Wrexham. 😔🔴",
+      "url": "https://www.wrexhamreds.com/news/latest-phil-parkinson-confirms-callum-ohare-injury-blow/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-04T17:00:00+00:00",
+      "category": "Injuries"
+    },
+    {
+      "id": "0b9825fee017074b4f1d3a",
+      "title": "Phil Parkinson reveals another transfer avenue Wrexham are exploring ahead of the January window",
+      "summary": "Parkinson is keeping his options open ahead of January. Sensible approach? 🤔",
+      "url": "https://www.wrexhamreds.com/transfers/latest-phil-parkinson-reveals-another-transfer-avenue-wrexham-are-exploring-ahead/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-04T15:00:00+00:00",
+      "category": "Transfers"
+    },
     {
       "id": "a5f68bee82870c3389d959",
       "title": "Phil Parkinson delivers worrying Josh Windass injury update as Wrexham suffer another setback",
@@ -74,33 +101,6 @@
       "category": "Club"
     },
     {
-      "id": "f4406610d559c051c26ed8",
-      "title": "Jenny Sugarman makes exciting Lili Jones admission after Wrexham star breaks club record",
-      "summary": "A record appearance holder at just 21 and Jenny Sugarman believes there's even more to come. ❤️",
-      "url": "https://www.wrexhamreds.com/news/latest-jenny-sugarman-makes-exciting-lili-jones-admission/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-02T12:00:00+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "281c4d602f1c93430962a2",
-      "title": "Wrexham Women are rewriting the Adran Premier record books",
-      "summary": "Something special is happening with Wrexham Women this season. 👏",
-      "url": "https://www.wrexhamreds.com/news/latest-wrexham-women-rewrite-adran-premier-records/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-02T07:00:00+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "f687aae647b3a829811835",
-      "title": "Josh Windass injury update as Phil Parkinson faces difficult decision over Wrexham return",
-      "summary": "Wrexham have really missed him this season. 😔 But getting this decision right could be crucial for Wrexham.",
-      "url": "https://www.wrexhamreds.com/news/latest-josh-windass-injury-update-phil-parkinson-wrexham-return/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-01T17:30:00+00:00",
-      "category": "Injuries"
-    },
-    {
       "id": "676eec4e6261af9311deb9",
       "title": "Much change and more key calls to come for Wrexham",
       "summary": "Wrexham are navigating their way through a significant period of change off the pitch as they continue their bid to reach the Premier League.",
@@ -156,6 +156,11 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "AMQZYRe9bpA",
+      "title": "PRESS CONFERENCE | Joe Worrall ahead of Norwich City",
+      "published": "2026-12-04T15:12:49+00:00"
+    },
     {
       "video_id": "9Vzr7WuenxQ",
       "title": "PRESS CONFERENCE | Phil Parkinson ahead of Norwich City",
@@ -225,11 +230,6 @@
       "video_id": "bhdSBt6Mw34",
       "title": "HOT TAKE | Wrexham v Portsmouth",
       "published": "2026-11-28T17:15:59+00:00"
-    },
-    {
-      "video_id": "XSJkU1hLknw",
-      "title": "TRIPLE A | Bristol City vs Wrexham AFC",
-      "published": "2026-11-27T18:35:11+00:00"
     }
   ],
   "sources": {

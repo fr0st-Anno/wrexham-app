@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:05:34+00:00",
+  "updated_at": "2026-12-04T21:59:17+00:00",
   "source": "football-data.org",
   "status": "connected",
   "season": {
@@ -81,30 +81,30 @@
     },
     {
       "position": 9,
+      "team_id": 563,
+      "crest": "https://crests.football-data.org/563.png",
+      "team": "West Ham",
+      "played": 19,
+      "goal_difference": 14,
+      "points": 28
+    },
+    {
+      "position": 10,
+      "team_id": 356,
+      "crest": "https://crests.football-data.org/356.png",
+      "team": "Sheffield Utd",
+      "played": 19,
+      "goal_difference": 6,
+      "points": 28
+    },
+    {
+      "position": 11,
       "team_id": 59,
       "crest": "https://crests.football-data.org/59.png",
       "team": "Blackburn",
       "played": 18,
       "goal_difference": 1,
       "points": 28
-    },
-    {
-      "position": 10,
-      "team_id": 563,
-      "crest": "https://crests.football-data.org/563.png",
-      "team": "West Ham",
-      "played": 18,
-      "goal_difference": 14,
-      "points": 27
-    },
-    {
-      "position": 11,
-      "team_id": 356,
-      "crest": "https://crests.football-data.org/356.png",
-      "team": "Sheffield Utd",
-      "played": 18,
-      "goal_difference": 6,
-      "points": 27
     },
     {
       "position": 12,
