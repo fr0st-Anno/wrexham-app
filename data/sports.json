@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:36:45+00:00",
+  "updated_at": "2026-12-05T20:54:19+00:00",
   "source": "football-data.org",
   "status": "connected",
   "season": {
@@ -9,74 +9,74 @@
   "standings": [
     {
       "position": 1,
-      "team_id": 343,
-      "crest": "https://crests.football-data.org/343.png",
-      "team": "Middlesbrough",
-      "played": 18,
-      "goal_difference": 12,
-      "points": 35
-    },
-    {
-      "position": 2,
       "team_id": 76,
       "crest": "https://crests.football-data.org/76.png",
       "team": "Wolverhampton",
-      "played": 18,
-      "goal_difference": 12,
-      "points": 35
+      "played": 19,
+      "goal_difference": 15,
+      "points": 38
     },
     {
-      "position": 3,
+      "position": 2,
       "team_id": 74,
       "crest": "https://crests.football-data.org/74.png",
       "team": "West Brom",
-      "played": 18,
-      "goal_difference": 11,
-      "points": 35
+      "played": 19,
+      "goal_difference": 13,
+      "points": 38
     },
     {
-      "position": 4,
+      "position": 3,
       "team_id": 70,
       "crest": "https://crests.football-data.org/70.png",
       "team": "Stoke",
-      "played": 18,
-      "goal_difference": 7,
-      "points": 35
+      "played": 19,
+      "goal_difference": 8,
+      "points": 38
+    },
+    {
+      "position": 4,
+      "team_id": 343,
+      "crest": "https://crests.football-data.org/343.png",
+      "team": "Middlesbrough",
+      "played": 19,
+      "goal_difference": 12,
+      "points": 36
     },
     {
       "position": 5,
-      "team_id": 332,
-      "crest": "https://crests.football-data.org/332.png",
-      "team": "Birmingham",
-      "played": 18,
-      "goal_difference": 13,
-      "points": 32
-    },
-    {
-      "position": 6,
-      "team_id": 340,
-      "crest": "https://crests.football-data.org/340.png",
-      "team": "Southampton",
-      "played": 18,
-      "goal_difference": 18,
-      "points": 31
-    },
-    {
-      "position": 7,
       "team_id": 72,
       "crest": "https://crests.football-data.org/72.png",
       "team": "Swansea",
-      "played": 18,
-      "goal_difference": 6,
-      "points": 30
+      "played": 19,
+      "goal_difference": 8,
+      "points": 33
+    },
+    {
+      "position": 6,
+      "team_id": 332,
+      "crest": "https://crests.football-data.org/332.png",
+      "team": "Birmingham",
+      "played": 19,
+      "goal_difference": 12,
+      "points": 32
+    },
+    {
+      "position": 7,
+      "team_id": 340,
+      "crest": "https://crests.football-data.org/340.png",
+      "team": "Southampton",
+      "played": 19,
+      "goal_difference": 15,
+      "points": 31
     },
     {
       "position": 8,
       "team_id": 69,
       "crest": "https://crests.football-data.org/69.png",
       "team": "QPR",
-      "played": 18,
-      "goal_difference": 7,
+      "played": 19,
+      "goal_difference": 6,
       "points": 29
     },
     {
@@ -102,8 +102,8 @@
       "team_id": 59,
       "crest": "https://crests.football-data.org/59.png",
       "team": "Blackburn",
-      "played": 18,
-      "goal_difference": 1,
+      "played": 19,
+      "goal_difference": -1,
       "points": 28
     },
     {
@@ -111,80 +111,80 @@
       "team_id": 68,
       "crest": "https://crests.football-data.org/68.png",
       "team": "Norwich",
-      "played": 18,
+      "played": 19,
       "goal_difference": 9,
-      "points": 26
+      "points": 27
     },
     {
       "position": 13,
-      "team_id": 325,
-      "crest": "https://crests.football-data.org/325.png",
-      "team": "Portsmouth",
-      "played": 18,
-      "goal_difference": 2,
+      "team_id": 404,
+      "crest": "https://crests.football-data.org/404.png",
+      "team": "Wrexham",
+      "played": 19,
+      "goal_difference": 0,
       "points": 26
     },
     {
       "position": 14,
-      "team_id": 404,
-      "crest": "https://crests.football-data.org/404.png",
-      "team": "Wrexham",
-      "played": 18,
+      "team_id": 325,
+      "crest": "https://crests.football-data.org/325.png",
+      "team": "Portsmouth",
+      "played": 19,
       "goal_difference": 0,
-      "points": 25
+      "points": 26
     },
     {
       "position": 15,
       "team_id": 60,
       "crest": "https://crests.football-data.org/60.png",
       "team": "Bolton",
-      "played": 18,
-      "goal_difference": -9,
-      "points": 21
+      "played": 19,
+      "goal_difference": -7,
+      "points": 24
     },
     {
       "position": 16,
       "team_id": 348,
       "crest": "https://crests.football-data.org/348.png",
       "team": "Charlton",
-      "played": 18,
-      "goal_difference": -8,
-      "points": 20
+      "played": 19,
+      "goal_difference": -7,
+      "points": 23
     },
     {
       "position": 17,
-      "team_id": 387,
-      "crest": "https://crests.football-data.org/387.png",
-      "team": "Bristol City",
-      "played": 18,
-      "goal_difference": -11,
-      "points": 19
-    },
-    {
-      "position": 18,
       "team_id": 384,
       "crest": "https://crests.football-data.org/384.png",
       "team": "Millwall",
-      "played": 18,
-      "goal_difference": -7,
-      "points": 18
+      "played": 19,
+      "goal_difference": -6,
+      "points": 21
     },
     {
-      "position": 19,
+      "position": 18,
       "team_id": 715,
       "crest": "https://crests.football-data.org/715.png",
       "team": "Cardiff",
-      "played": 18,
-      "goal_difference": -8,
-      "points": 18
+      "played": 19,
+      "goal_difference": -7,
+      "points": 21
+    },
+    {
+      "position": 19,
+      "team_id": 387,
+      "crest": "https://crests.football-data.org/387.png",
+      "team": "Bristol City",
+      "played": 19,
+      "goal_difference": -13,
+      "points": 19
     },
     {
       "position": 20,
       "team_id": 346,
       "crest": "https://crests.football-data.org/346.png",
       "team": "Watford",
-      "played": 18,
-      "goal_difference": -15,
+      "played": 19,
+      "goal_difference": -16,
       "points": 16
     },
     {
@@ -192,8 +192,8 @@
       "team_id": 1126,
       "crest": "https://crests.football-data.org/1126.png",
       "team": "Lincoln City",
-      "played": 18,
-      "goal_difference": -16,
+      "played": 19,
+      "goal_difference": -17,
       "points": 16
     },
     {
@@ -219,26 +219,12 @@
       "team_id": 342,
       "crest": "https://crests.football-data.org/342.png",
       "team": "Derby County",
-      "played": 18,
+      "played": 19,
       "goal_difference": -21,
-      "points": 11
+      "points": 12
     }
   ],
   "fixtures": [
-    {
-      "id": 561980,
-      "home_id": 68,
-      "away_id": 404,
-      "home_crest": "https://crests.football-data.org/68.png",
-      "away_crest": "https://crests.football-data.org/404.png",
-      "home": "Norwich",
-      "away": "Wrexham",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "competition": "Championship",
-      "status": "SCHEDULED",
-      "home_score": null,
-      "away_score": null
-    },
     {
       "id": 561992,
       "home_id": 404,
@@ -332,6 +318,20 @@
       "home": "Preston NE",
       "away": "Wrexham",
       "kickoff": "2027-01-16T12:00:00Z",
+      "competition": "Championship",
+      "status": "SCHEDULED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": 562073,
+      "home_id": 404,
+      "away_id": 356,
+      "home_crest": "https://crests.football-data.org/404.png",
+      "away_crest": "https://crests.football-data.org/356.png",
+      "home": "Wrexham",
+      "away": "Sheffield Utd",
+      "kickoff": "2027-01-23T12:00:00Z",
       "competition": "Championship",
       "status": "SCHEDULED",
       "home_score": null,
@@ -452,7 +452,22 @@
       "away_score": 1
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": 561980,
+      "home_id": 68,
+      "away_id": 404,
+      "home_crest": "https://crests.football-data.org/68.png",
+      "away_crest": "https://crests.football-data.org/404.png",
+      "home": "Norwich",
+      "away": "Wrexham",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "competition": "Championship",
+      "status": "SCHEDULED",
+      "home_score": null,
+      "away_score": null
+    }
+  ],
   "squad": [
     {
       "name": "Danny Ward",

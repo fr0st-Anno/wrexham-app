@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-05T12:36:43+00:00",
+  "updated_at": "2026-12-05T20:54:17+00:00",
   "news": [
+    {
+      "id": "97fccd0eaa9cc70425d5f9",
+      "title": "Phil Parkinson’s incredible Wrexham record in numbers as he overtakes another club great",
+      "summary": "Only two managers in Wrexham history have managed more games now 👏 When you sit down and look at the numbers, you realise just how much Parky has achieved here. 🔴",
+      "url": "https://www.wrexhamreds.com/features/latest-phil-parkinsons-incredible-wrexham-record-in-numbers/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-05T19:46:00+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "c558438dd8cc4c46f8c430",
+      "title": "O'Brien lauded as Wrexham dealt Whiteman blow",
+      "summary": "Phil Parkinson lauded Lewis O'Brien for his performance in Wrexham's 1-1 draw with Norwich City, although the manager revealed Ben Whiteman sustained a foot injury at Carrow Road.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1rqg6ez5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-05T18:25:08+00:00",
+      "category": "Injuries"
+    },
+    {
+      "id": "8f5d46a4f5616bead75f2f",
+      "title": "Clement to miss Wrexham visit due to illness",
+      "summary": "Norwich City boss Philippe Clement will miss Saturday's match against Wrexham due to illness.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqy80g51xxe7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport Championship",
+      "published": "2026-12-05T13:42:50+00:00",
+      "category": "Matches"
+    },
+    {
+      "id": "d5ce23402ef480f973358f",
+      "title": "Latest Wrexham Kop Stand footage reveals significant roof progress as construction continues",
+      "summary": "Another busy week at the Racecourse as Wrexham's new Kop Stand moves closer to completion.",
+      "url": "https://www.wrexhamreds.com/news/latest-wrexham-kop-stand-footage-reveals-significant-roof-progress-as-construction-continues/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-05T13:21:00+00:00",
+      "category": "Club"
+    },
     {
       "id": "9d3e4ee52965bc4de1fe63",
       "title": "Wrexham’s next CEO faces major Racecourse decisions that will affect season ticket holders",
@@ -74,24 +110,6 @@
       "category": "Transfers"
     },
     {
-      "id": "a5f68bee82870c3389d959",
-      "title": "Phil Parkinson delivers worrying Josh Windass injury update as Wrexham suffer another setback",
-      "summary": "Gutted for Josh Windass. Wrexham have really missed him this season. 😔🔴",
-      "url": "https://www.wrexhamreds.com/news/latest-phil-parkinson-delivers-worrying-josh-windass-injury-update/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-04T07:00:00+00:00",
-      "category": "Injuries"
-    },
-    {
-      "id": "954a14ef670d61db91f2bd",
-      "title": "Phil Parkinson confirms January transfer talks as Wrexham’s injury problems continue to mount",
-      "summary": "January can't come soon enough! Parkinson has already held talks over strengthening the squad. 👀🔴",
-      "url": "https://www.wrexhamreds.com/transfers/latest-phil-parkinson-confirms-january-transfer-talks/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-03T19:41:53+00:00",
-      "category": "Injuries"
-    },
-    {
       "id": "d826bf82694bce692b1aec",
       "title": "Wrexham dealt double blow but Broadhead in training",
       "summary": "Callum O'Hare and Josh Windass suffer injury setbacks, but Wrexham are set to be boosted by Wales international Nathan Broadhead's return.",
@@ -107,24 +125,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cm62p50e85p8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Welsh Football",
       "published": "2026-11-30T12:23:00+00:00",
-      "category": "Transfers"
-    },
-    {
-      "id": "fbe2aad5139e0daf1a7ebd",
-      "title": "Cardiff hit eight without reply against Aberystwyth",
-      "summary": "Cardiff City win big, with TNS, Wrexham and Cardiff Met also tasting success on Sunday in the Adran Premier.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5dj1zv0dk0do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-11-29T16:41:58+00:00",
-      "category": "Matches"
-    },
-    {
-      "id": "2b46ce4b34b715320c38a1",
-      "title": "Sky still the limit for Wrexham - Parkin",
-      "summary": "Departing assistant manager Steve Parkin believes the sky is the limit for Wrexham as he leaves the Championship club following 292 matches in the dugout.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx7v21l9mgpzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-11-28T18:11:38+00:00",
       "category": "Transfers"
     },
     {
@@ -147,6 +147,16 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "Kl0kGgsOaVQ",
+      "title": "INTERVIEW | Lewis O'Brien after Norwich City",
+      "published": "2026-12-05T19:08:29+00:00"
+    },
+    {
+      "video_id": "I4yRd_vYH7o",
+      "title": "HOT TAKE | Norwich City v Wrexham",
+      "published": "2026-12-05T17:36:24+00:00"
+    },
     {
       "video_id": "AMQZYRe9bpA",
       "title": "PRESS CONFERENCE | Joe Worrall ahead of Norwich City",
@@ -211,21 +221,11 @@
       "video_id": "FyOK1sz-s_A",
       "title": "INTERVIEW | Steve Parkin after Portsmouth",
       "published": "2026-11-28T18:46:21+00:00"
-    },
-    {
-      "video_id": "2BjBQRdbk8U",
-      "title": "Wrexham Match Day Live - Wrexham vs Portsmouth",
-      "published": "2026-11-28T17:51:32+00:00"
-    },
-    {
-      "video_id": "bhdSBt6Mw34",
-      "title": "HOT TAKE | Wrexham v Portsmouth",
-      "published": "2026-11-28T17:15:59+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (6 relevant items)",
+    "BBC Welsh Football": "OK (5 relevant items)",
     "BBC Sport Championship": "OK (1 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
