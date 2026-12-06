@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-06T10:49:47+00:00",
+  "updated_at": "2026-12-06T19:14:11+00:00",
   "news": [
+    {
+      "id": "ad9b4f7510d58e5f08d981",
+      "title": "Adran Premier: TNS beat Cardiff late on & Wrexham hit 11",
+      "summary": "TNS come back to beat Cardiff City in a seven-goal thriller as leaders Wrexham put 11 past Cardiff Met.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqz0ke4j493yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-06T17:11:57+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "7d998339f7bb142f42e95b",
+      "title": "Wrexham now stand alone across all 92 clubs after Leeds United lose remarkable record",
+      "summary": "Of all 92 clubs, only Wrexham are left on the list. What a bizarre statistic! 😳",
+      "url": "https://www.wrexhamreds.com/news/latest-the-remarkable-statistic-behind-wrexhams-championship-campaign/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-06T16:21:00+00:00",
+      "category": "Matches"
+    },
+    {
+      "id": "5746faa78ad54fe234b6a0",
+      "title": "Phil Parkinson’s comments about Anthony Patterson are exactly what Wrexham fans want to hear",
+      "summary": "Getting better with every game and Parky has noticed it too. Really encouraging comments about Patterson. 🧤👏",
+      "url": "https://www.wrexhamreds.com/news/phil-parkinsons-comments-about-anthony-patterson-are-exactly-what-wrexham-fans-want-to-hear/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-06T12:41:00+00:00",
+      "category": "Club"
+    },
     {
       "id": "53b7940946d34a08900872",
       "title": "Watch: Massive credit to the 470 Wrexham fans who made the journey to Norwich despite ticket prices",
@@ -56,15 +83,6 @@
       "category": "Injuries"
     },
     {
-      "id": "8f5d46a4f5616bead75f2f",
-      "title": "Clement to miss Wrexham visit due to illness",
-      "summary": "Norwich City boss Philippe Clement will miss Saturday's match against Wrexham due to illness.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqy80g51xxe7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport Championship",
-      "published": "2026-12-05T13:42:50+00:00",
-      "category": "Matches"
-    },
-    {
       "id": "d5ce23402ef480f973358f",
       "title": "Latest Wrexham Kop Stand footage reveals significant roof progress as construction continues",
       "summary": "Another busy week at the Racecourse as Wrexham's new Kop Stand moves closer to completion.",
@@ -89,24 +107,6 @@
       "url": "https://www.wrexhamreds.com/features/wrexhams-popularity-is-coming-at-a-cost-to-the-supporters-who-built-the-club/",
       "source": "Wrexham Reds",
       "published": "2026-12-05T10:30:00+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "1d4148c2404476efb72f04",
-      "title": "Phil Parkinson set to overtake Wrexham great as milestone highlights two very different eras",
-      "summary": "Another milestone for Parky today. A fitting time to remember just what Denis Smith did for our club. 👏",
-      "url": "https://www.wrexhamreds.com/news/latest-phil-parkinsons-milestone-tells-the-story/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-05T09:00:00+00:00",
-      "category": "Matches"
-    },
-    {
-      "id": "2c089ce2c7541702737474",
-      "title": "Why Championship clubs charge Wrexham fans more for away tickets as calls for a price cap grow",
-      "summary": "£37 for a Championship away ticket. £30 maximum in the Premier League. Something doesn't add up. 🤔",
-      "url": "https://www.wrexhamreds.com/features/latest-why-championship-clubs-charge-wrexham-fans-more-for-away-tickets-as-calls-for-a-price-cap-grow/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-05T08:03:31+00:00",
       "category": "Club"
     },
     {
@@ -147,6 +147,11 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "eGGdNBNUGJc",
+      "title": "HOT TAKE | Cardiff Met v Wrexham",
+      "published": "2026-12-06T16:58:56+00:00"
+    },
     {
       "video_id": "zTANrnxbsks",
       "title": "HIGHLIGHTS | Norwich City vs Wrexham AFC",
@@ -216,17 +221,12 @@
       "video_id": "l5r6-pWpCfU",
       "title": "Y CHWIBAN TERFYNOL | Wrecsam yn erbyn Portsmouth",
       "published": "2026-11-28T19:28:24+00:00"
-    },
-    {
-      "video_id": "3_PY9Whk9HQ",
-      "title": "INTERVIEW | Anthony Patterson after Portsmouth",
-      "published": "2026-11-28T18:47:35+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (5 relevant items)",
-    "BBC Sport Championship": "OK (1 relevant items)",
+    "BBC Welsh Football": "OK (6 relevant items)",
+    "BBC Sport Championship": "OK (0 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
     "Wrexham AFC YouTube": "OK (15 relevant items)"
