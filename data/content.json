@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:54:17+00:00",
+  "updated_at": "2026-12-06T02:16:14+00:00",
   "news": [
     {
       "id": "97fccd0eaa9cc70425d5f9",
@@ -148,6 +148,11 @@
   ],
   "videos": [
     {
+      "video_id": "zTANrnxbsks",
+      "title": "HIGHLIGHTS | Norwich City vs Wrexham AFC",
+      "published": "2026-12-06T00:00:13+00:00"
+    },
+    {
       "video_id": "Kl0kGgsOaVQ",
       "title": "INTERVIEW | Lewis O'Brien after Norwich City",
       "published": "2026-12-05T19:08:29+00:00"
@@ -216,11 +221,6 @@
       "video_id": "3_PY9Whk9HQ",
       "title": "INTERVIEW | Anthony Patterson after Portsmouth",
       "published": "2026-11-28T18:47:35+00:00"
-    },
-    {
-      "video_id": "FyOK1sz-s_A",
-      "title": "INTERVIEW | Steve Parkin after Portsmouth",
-      "published": "2026-11-28T18:46:21+00:00"
     }
   ],
   "sources": {
