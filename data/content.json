@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-06T02:16:14+00:00",
+  "updated_at": "2026-12-06T10:49:47+00:00",
   "news": [
+    {
+      "id": "53b7940946d34a08900872",
+      "title": "Watch: Massive credit to the 470 Wrexham fans who made the journey to Norwich despite ticket prices",
+      "summary": "Football is better with packed away ends. It's time the Championship took affordable ticket prices seriously. 🎟️",
+      "url": "https://www.wrexhamreds.com/match-coverage/watch-massive-credit-to-the-470-wrexham-fans-who-made-the-journey-to-norwich-despite-ticket-prices/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-06T10:27:00+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "5f4edf1f8f509002e1b30d",
+      "title": "Anthony Patterson is getting better with every game for Wrexham and his Norwich display proved it",
+      "summary": "Our man of the match against Norwich. Getting better with every game and looking increasingly assured between the sticks. 🧤👏",
+      "url": "https://www.wrexhamreds.com/features/anthony-patterson-is-getting-better-with-every-game-for-wrexham-and-his-norwich-display-proved-it/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-06T09:38:57+00:00",
+      "category": "Matches"
+    },
+    {
+      "id": "1b85577decae0a5d679d6e",
+      "title": "Phil Parkinson has found a winning formula at Wrexham and one statistic shows just how well it works",
+      "summary": "Parky deserves plenty of credit for getting this combination together. Some impressive numbers! 👏",
+      "url": "https://www.wrexhamreds.com/news/latest-phil-parkinson-has-found-the-defensive-formula-at-wrexham/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-06T09:25:28+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "e98e27f3dacc564d9abce2",
+      "title": "Championship ticket prices risk pricing out the next generation of Wrexham supporters",
+      "summary": "£80 for a parent and child at Coventry last season, before even paying for travel or food. Football needs to do better.",
+      "url": "https://www.wrexhamreds.com/features/latest-championship-ticket-prices-risk-pricing-out-the-next-generation-of-wrexham-supporters/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-06T08:12:00+00:00",
+      "category": "Club"
+    },
     {
       "id": "97fccd0eaa9cc70425d5f9",
       "title": "Phil Parkinson’s incredible Wrexham record in numbers as he overtakes another club great",
@@ -72,42 +108,6 @@
       "source": "Wrexham Reds",
       "published": "2026-12-05T08:03:31+00:00",
       "category": "Club"
-    },
-    {
-      "id": "80e57cff66b1078cdc93b4",
-      "title": "Phil Parkinson’s last game without Steve Parkin ended in disaster",
-      "summary": "762 games and five promotions later, Parkinson will NOT be hoping for the same outcome 🫣",
-      "url": "https://www.wrexhamreds.com/features/latest-phil-parkinsons-last-game-without-steve-parkin-ended-in-disaster/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-05T07:00:00+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "0316ffbc6ec2902039f6d5",
-      "title": "Steve Nickson faces his first major Wrexham transfer challenge after Phil Parkinson’s injury update",
-      "summary": "Time for Steve Nickson to show what he can bring to Wrexham. A big January awaits. 👀🔴",
-      "url": "https://www.wrexhamreds.com/features/latest-steve-nicksons-january-challenge/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-04T19:00:00+00:00",
-      "category": "Injuries"
-    },
-    {
-      "id": "51bd80e3f47a78dd981968",
-      "title": "Phil Parkinson confirms Callum O’Hare injury blow",
-      "summary": "Gutted for Callum O'Hare. A massive blow for Wrexham. 😔🔴",
-      "url": "https://www.wrexhamreds.com/news/latest-phil-parkinson-confirms-callum-ohare-injury-blow/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-04T17:00:00+00:00",
-      "category": "Injuries"
-    },
-    {
-      "id": "0b9825fee017074b4f1d3a",
-      "title": "Phil Parkinson reveals another transfer avenue Wrexham are exploring ahead of the January window",
-      "summary": "Parkinson is keeping his options open ahead of January. Sensible approach? 🤔",
-      "url": "https://www.wrexhamreds.com/transfers/latest-phil-parkinson-reveals-another-transfer-avenue-wrexham-are-exploring-ahead/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-04T15:00:00+00:00",
-      "category": "Transfers"
     },
     {
       "id": "d826bf82694bce692b1aec",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:16:16+00:00",
+  "updated_at": "2026-12-06T10:49:49+00:00",
   "source": "football-data.org",
   "status": "connected",
   "season": {
@@ -340,20 +340,6 @@
   ],
   "results": [
     {
-      "id": 561980,
-      "home_id": 68,
-      "away_id": 404,
-      "home_crest": "https://crests.football-data.org/68.png",
-      "away_crest": "https://crests.football-data.org/404.png",
-      "home": "Norwich",
-      "away": "Wrexham",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "competition": "Championship",
-      "status": "FINISHED",
-      "home_score": 1,
-      "away_score": 1
-    },
-    {
       "id": 561965,
       "home_id": 404,
       "away_id": 325,
@@ -450,9 +436,38 @@
       "status": "FINISHED",
       "home_score": 2,
       "away_score": 0
+    },
+    {
+      "id": 561892,
+      "home_id": 404,
+      "away_id": 1081,
+      "home_crest": "https://crests.football-data.org/404.png",
+      "away_crest": "https://crests.football-data.org/1081.png",
+      "home": "Wrexham",
+      "away": "Preston NE",
+      "kickoff": "2026-10-17T14:00:00Z",
+      "competition": "Championship",
+      "status": "FINISHED",
+      "home_score": 4,
+      "away_score": 1
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": 561980,
+      "home_id": 68,
+      "away_id": 404,
+      "home_crest": "https://crests.football-data.org/68.png",
+      "away_crest": "https://crests.football-data.org/404.png",
+      "home": "Norwich",
+      "away": "Wrexham",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "competition": "Championship",
+      "status": "SCHEDULED",
+      "home_score": null,
+      "away_score": null
+    }
+  ],
   "squad": [
     {
       "name": "Danny Ward",
