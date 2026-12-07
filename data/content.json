@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:14:11+00:00",
+  "updated_at": "2026-12-07T01:28:16+00:00",
   "news": [
     {
       "id": "ad9b4f7510d58e5f08d981",
@@ -148,6 +148,11 @@
   ],
   "videos": [
     {
+      "video_id": "WAeC3Eax8JI",
+      "title": "HIGHLIGHTS | Cardiff Met vs Wrexham AFC Women",
+      "published": "2026-12-06T20:40:04+00:00"
+    },
+    {
       "video_id": "eGGdNBNUGJc",
       "title": "HOT TAKE | Cardiff Met v Wrexham",
       "published": "2026-12-06T16:58:56+00:00"
@@ -216,11 +221,6 @@
       "video_id": "3UzMN8iX1do",
       "title": "Staff and Players pay tribute to Steve Parkin 🫡",
       "published": "2026-11-28T20:38:17+00:00"
-    },
-    {
-      "video_id": "l5r6-pWpCfU",
-      "title": "Y CHWIBAN TERFYNOL | Wrecsam yn erbyn Portsmouth",
-      "published": "2026-11-28T19:28:24+00:00"
     }
   ],
   "sources": {
