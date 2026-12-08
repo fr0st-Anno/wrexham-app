@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-08T10:50:05+00:00",
+  "updated_at": "2026-12-08T22:19:44+00:00",
   "news": [
+    {
+      "id": "195a56ab1bd97138ce41e4",
+      "title": "Wrexham see off Charlton",
+      "summary": "George Thomason's spectacular strike and a late Jacques Ekomie header gave Wrexham a 2-0 victory over Charlton at the Racecourse Ground.",
+      "url": "https://www.skysports.com/football/wrexham-vs-charlton-athletic/report/560733",
+      "source": "Sky Sports",
+      "published": "2026-12-08T21:30:00+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "46d2fa1af991cb157c2d3e",
+      "title": "Wrexham topped the Championship in one key statistic that backs up Phil Parkinson’s assessment",
+      "summary": "An interesting statistic from Saturday's draw at Carrow Road. The lads certainly put a shift in! 👏 Looking for more of this tonight!",
+      "url": "https://www.wrexhamreds.com/match-coverage/latest-wrexham-topped-the-championship-in-one-key-statistic-that-backs-up-phil-parkinsons-assessment/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-08T17:09:00+00:00",
+      "category": "Matches"
+    },
+    {
+      "id": "20b8b99f1f2ed4be2d1aa7",
+      "title": "The remarkable 52-year record Wrexham can extend against Charlton at the Racecourse",
+      "summary": "Nearly 52 years in the making. Let's keep that run going tonight! 🔴",
+      "url": "https://www.wrexhamreds.com/match-coverage/latest-the-remarkable-52-year-record-wrexham-can-extend-against-charlton-at-the-racecourse/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-08T15:56:29+00:00",
+      "category": "Club"
+    },
     {
       "id": "66ddea97e4d9d191e6d9d2",
       "title": "Wrexham are closing in on remarkable home record after extending impressive run",
@@ -110,24 +137,6 @@
       "category": "Matches"
     },
     {
-      "id": "5746faa78ad54fe234b6a0",
-      "title": "Phil Parkinson’s comments about Anthony Patterson are exactly what Wrexham fans want to hear",
-      "summary": "Getting better with every game and Parky has noticed it too. Really encouraging comments about Patterson. 🧤👏",
-      "url": "https://www.wrexhamreds.com/news/phil-parkinsons-comments-about-anthony-patterson-are-exactly-what-wrexham-fans-want-to-hear/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-06T12:41:00+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "53b7940946d34a08900872",
-      "title": "Watch: Massive credit to the 470 Wrexham fans who made the journey to Norwich despite ticket prices",
-      "summary": "Football is better with packed away ends. It's time the Championship took affordable ticket prices seriously. 🎟️",
-      "url": "https://www.wrexhamreds.com/match-coverage/watch-massive-credit-to-the-470-wrexham-fans-who-made-the-journey-to-norwich-despite-ticket-prices/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-06T10:27:00+00:00",
-      "category": "Club"
-    },
-    {
       "id": "d826bf82694bce692b1aec",
       "title": "Wrexham dealt double blow but Broadhead in training",
       "summary": "Callum O'Hare and Josh Windass suffer injury setbacks, but Wrexham are set to be boosted by Wales international Nathan Broadhead's return.",
@@ -156,6 +165,21 @@
     }
   ],
   "videos": [
+    {
+      "video_id": "UM0hfxuwDXg",
+      "title": "HOT TAKE | Wrexham v Charlton Athletic",
+      "published": "2026-12-08T21:46:17+00:00"
+    },
+    {
+      "video_id": "ksy3YhApZmk",
+      "title": "Wrexham Match Day Live - Wrexham vs Charlton Athletic",
+      "published": "2026-07-15T11:57:54+00:00"
+    },
+    {
+      "video_id": "CfTLzTZsjts",
+      "title": "PRESS CONFERENCE | George Dobson ahead of Charlton Athletic",
+      "published": "2026-12-08T12:32:23+00:00"
+    },
     {
       "video_id": "WtjIKc-JqL0",
       "title": "PRESS CONFERENCE | Phil Parkinson ahead of Charlton Athletic",
@@ -215,21 +239,6 @@
       "video_id": "-SGLmCo3K0o",
       "title": "INTERVIEW | Jenny Sugarman after Swansea City",
       "published": "2026-11-30T14:28:14+00:00"
-    },
-    {
-      "video_id": "2s8o_uXPNd0",
-      "title": "HIGHLIGHTS | Wrexham AFC Women vs Swansea City",
-      "published": "2026-11-30T10:37:19+00:00"
-    },
-    {
-      "video_id": "S5crIYZcn9U",
-      "title": "HOT TAKE | Wrexham v Swansea City",
-      "published": "2026-11-29T17:07:03+00:00"
-    },
-    {
-      "video_id": "ZFk6jmqW8-4",
-      "title": "HIGHLIGHTS | Wrexham AFC vs Portsmouth",
-      "published": "2026-11-29T00:00:18+00:00"
     }
   ],
   "sources": {
@@ -237,7 +246,7 @@
     "BBC Welsh Football": "OK (7 relevant items)",
     "BBC Sport Championship": "OK (1 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
-    "Sky Sports": "OK (0 relevant items)",
+    "Sky Sports": "OK (1 relevant items)",
     "Wrexham AFC YouTube": "OK (15 relevant items)"
   }
 }
