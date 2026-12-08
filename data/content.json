@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-08T00:00:04+00:00",
+  "updated_at": "2026-12-08T10:50:05+00:00",
   "news": [
+    {
+      "id": "66ddea97e4d9d191e6d9d2",
+      "title": "Wrexham are closing in on remarkable home record after extending impressive run",
+      "summary": "An unbelieveable achievement, particularly at Championship level 💪",
+      "url": "https://www.wrexhamreds.com/features/latest-wrexham-are-closing-in-on-remarkable-home-record-after-extending-impressive-run/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-08T07:00:00+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "06eb0ca9c0d8e45774bbd5",
+      "title": "Wrexham's back-to-basics defensive revival",
+      "summary": "Wrexham boss Phil Parkinson and midfielder George Dobson feel the club's back-to-basics defensive approach has led to their improved Championship form.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwdr1m2e5rm5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-08T04:41:26+00:00",
+      "category": "Players"
+    },
     {
       "id": "a0c0101bf83a6799ceef3a",
       "title": "Wrexham send Sam Dalby a birthday message as potential reunion with former striker approaches",
@@ -108,24 +126,6 @@
       "source": "Wrexham Reds",
       "published": "2026-12-06T10:27:00+00:00",
       "category": "Club"
-    },
-    {
-      "id": "5f4edf1f8f509002e1b30d",
-      "title": "Anthony Patterson is getting better with every game for Wrexham and his Norwich display proved it",
-      "summary": "Our man of the match against Norwich. Getting better with every game and looking increasingly assured between the sticks. 🧤👏",
-      "url": "https://www.wrexhamreds.com/features/anthony-patterson-is-getting-better-with-every-game-for-wrexham-and-his-norwich-display-proved-it/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-06T09:38:57+00:00",
-      "category": "Matches"
-    },
-    {
-      "id": "c558438dd8cc4c46f8c430",
-      "title": "O'Brien lauded as Wrexham dealt Whiteman blow",
-      "summary": "Phil Parkinson lauded Lewis O'Brien for his performance in Wrexham's 1-1 draw with Norwich City, although the manager revealed Ben Whiteman sustained a foot injury at Carrow Road.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1rqg6ez5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-12-05T18:25:08+00:00",
-      "category": "Injuries"
     },
     {
       "id": "d826bf82694bce692b1aec",
