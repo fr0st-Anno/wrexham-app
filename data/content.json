@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08T22:19:44+00:00",
+  "updated_at": "2026-12-09T07:05:42+00:00",
   "news": [
     {
-      "id": "195a56ab1bd97138ce41e4",
-      "title": "Wrexham see off Charlton",
-      "summary": "George Thomason's spectacular strike and a late Jacques Ekomie header gave Wrexham a 2-0 victory over Charlton at the Racecourse Ground.",
-      "url": "https://www.skysports.com/football/wrexham-vs-charlton-athletic/report/560733",
-      "source": "Sky Sports",
-      "published": "2026-12-08T21:30:00+00:00",
+      "id": "5bb3312c236748ac45688f",
+      "title": "Greedy Wrexham take nothing for granted amid upturn",
+      "summary": "\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-08T22:48:02+00:00",
       "category": "Club"
     },
     {
@@ -137,15 +137,6 @@
       "category": "Matches"
     },
     {
-      "id": "d826bf82694bce692b1aec",
-      "title": "Wrexham dealt double blow but Broadhead in training",
-      "summary": "Callum O'Hare and Josh Windass suffer injury setbacks, but Wrexham are set to be boosted by Wales international Nathan Broadhead's return.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqj3kve1282yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-12-03T13:56:05+00:00",
-      "category": "Injuries"
-    },
-    {
       "id": "c7791fc7d1869a2c53f35c",
       "title": "Wrexham AFC",
       "summary": "Wrexham assistant boss Steve Parkin reflects on football retirement with Simon Davies.",
@@ -245,8 +236,8 @@
     "Wrexham Reds": "OK (10 relevant items)",
     "BBC Welsh Football": "OK (7 relevant items)",
     "BBC Sport Championship": "OK (1 relevant items)",
-    "BBC Sport": "OK (0 relevant items)",
-    "Sky Sports": "OK (1 relevant items)",
-    "Wrexham AFC YouTube": "OK (15 relevant items)"
+    "BBC Sport": "OK (1 relevant items)",
+    "Sky Sports": "OK (0 relevant items)",
+    "Wrexham AFC YouTube": "Unavailable during this update"
   }
 }
