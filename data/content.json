@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-09T07:05:42+00:00",
+  "updated_at": "2026-12-09T22:22:58+00:00",
   "news": [
+    {
+      "id": "7ed98de58fc624ff2b2367",
+      "title": "Wrexham’s Championship progress laid bare as statistics reveal how they compare to last season",
+      "summary": "20 games played. How much have Wrexham improved compared to last season? Some interesting numbers here. 👀",
+      "url": "https://www.wrexhamreds.com/features/latest-wrexhams-championship-progress-laid-bare-as-statistics-reveal-how-they-compare-to-last-season/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-09T17:00:00+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "c9bad6930b9537ba1200c6",
+      "title": "Wrexham issue major Kop stand update as supporters learn more about season ticket plans",
+      "summary": "An important update for anyone hoping to get a season ticket in the new Kop. 👀",
+      "url": "https://www.wrexhamreds.com/news/latest-wrexham-issue-new-kop-stand-opening-and-season-ticket-update/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-09T16:00:00+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "024ce05d1e48f776838173",
+      "title": "Phil Parkinson is turning the Racecourse into a fortress and the numbers prove it",
+      "summary": "Parky's men are making home advantage count. You love to see it! 🔴",
+      "url": "https://www.wrexhamreds.com/features/phil-parkinson-is-turning-the-racecourse-into-a-fortress-and-the-numbers-prove-it/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-09T15:27:08+00:00",
+      "category": "Club"
+    },
     {
       "id": "5bb3312c236748ac45688f",
       "title": "Greedy Wrexham take nothing for granted amid upturn",
@@ -92,33 +119,6 @@
       "category": "Club"
     },
     {
-      "id": "01c8a7ceaaabc0c916004a",
-      "title": "Wrexham's Whiteman injury fears ease following scan",
-      "summary": "Wrexham receive a fitness boost after a scan reveals midfielder Ben Whiteman has not broken his foot as initially feared.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7xkyn8v0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-12-07T15:52:24+00:00",
-      "category": "Injuries"
-    },
-    {
-      "id": "b45b2e6e43c3cce1712ade",
-      "title": "Wrexham receive welcome Ben Whiteman injury update after Phil Parkinson’s initial concerns",
-      "summary": "A huge relief after Saturday's worrying scenes at Carrow Road. ❤️",
-      "url": "https://www.wrexhamreds.com/news/wrexham-receive-welcome-ben-whiteman-injury-update-after-phil-parkinsons-initial-concerns/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-07T15:37:37+00:00",
-      "category": "Injuries"
-    },
-    {
-      "id": "c58a5528a9aedec943ea24",
-      "title": "Wrexham hail Ava Suckley as she joins Rosie Hughes in an exclusive goalscoring club",
-      "summary": "Only Rosie Hughes had done it before her. Take a bow, Ava Suckley! 👏",
-      "url": "https://www.wrexhamreds.com/news/latest-wrexham-hail-ava-suckley-as-she-joins-rosie-hughes-in-exclusive-goalscoring-club/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-07T15:21:48+00:00",
-      "category": "Club"
-    },
-    {
       "id": "ad9b4f7510d58e5f08d981",
       "title": "Adran Premier: TNS beat Cardiff late on & Wrexham hit 11",
       "summary": "TNS come back to beat Cardiff City in a seven-goal thriller as leaders Wrexham put 11 past Cardiff Met.",
@@ -126,15 +126,6 @@
       "source": "BBC Welsh Football",
       "published": "2026-12-06T17:11:57+00:00",
       "category": "Club"
-    },
-    {
-      "id": "7d998339f7bb142f42e95b",
-      "title": "Wrexham now stand alone across all 92 clubs after Leeds United lose remarkable record",
-      "summary": "Of all 92 clubs, only Wrexham are left on the list. What a bizarre statistic! 😳",
-      "url": "https://www.wrexhamreds.com/news/latest-the-remarkable-statistic-behind-wrexhams-championship-campaign/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-06T16:21:00+00:00",
-      "category": "Matches"
     },
     {
       "id": "c7791fc7d1869a2c53f35c",
@@ -157,14 +148,44 @@
   ],
   "videos": [
     {
-      "video_id": "UM0hfxuwDXg",
-      "title": "HOT TAKE | Wrexham v Charlton Athletic",
-      "published": "2026-12-08T21:46:17+00:00"
+      "video_id": "jfUm0_XtsYE",
+      "title": "This Christmas, We're Together ❤️",
+      "published": "2026-12-09T15:38:08+00:00"
+    },
+    {
+      "video_id": "mK5qW_YZrtQ",
+      "title": "HIGHLIGHTS | Wrexham AFC vs Charlton Athletic",
+      "published": "2026-12-09T00:00:20+00:00"
+    },
+    {
+      "video_id": "GtpH1XmNagk",
+      "title": "Y CHWIBAN TERFYNOL | Wrecsam yn erbyn Charlton Athletic",
+      "published": "2026-12-08T22:41:12+00:00"
+    },
+    {
+      "video_id": "qcccklV-1HI",
+      "title": "INTERVIEW | George Thomason after Charlton Athletic",
+      "published": "2026-12-08T22:40:32+00:00"
+    },
+    {
+      "video_id": "1jKOGJ051Wc",
+      "title": "INTERVIEW | Callum Doyle after Charlton Athletic",
+      "published": "2026-12-08T22:37:34+00:00"
+    },
+    {
+      "video_id": "afliJ_d7V50",
+      "title": "INTERVIEW | David Jones after Charlton Athletic",
+      "published": "2026-12-08T22:34:23+00:00"
     },
     {
       "video_id": "ksy3YhApZmk",
       "title": "Wrexham Match Day Live - Wrexham vs Charlton Athletic",
-      "published": "2026-07-15T11:57:54+00:00"
+      "published": "2026-12-08T22:25:19+00:00"
+    },
+    {
+      "video_id": "UM0hfxuwDXg",
+      "title": "HOT TAKE | Wrexham v Charlton Athletic",
+      "published": "2026-12-08T21:46:17+00:00"
     },
     {
       "video_id": "CfTLzTZsjts",
@@ -200,44 +221,14 @@
       "video_id": "I4yRd_vYH7o",
       "title": "HOT TAKE | Norwich City v Wrexham",
       "published": "2026-12-05T17:36:24+00:00"
-    },
-    {
-      "video_id": "AMQZYRe9bpA",
-      "title": "PRESS CONFERENCE | Joe Worrall ahead of Norwich City",
-      "published": "2026-12-04T15:12:49+00:00"
-    },
-    {
-      "video_id": "9Vzr7WuenxQ",
-      "title": "PRESS CONFERENCE | Phil Parkinson ahead of Norwich City",
-      "published": "2026-12-03T15:08:23+00:00"
-    },
-    {
-      "video_id": "_WCWnkWdymA",
-      "title": "FEATURE | Lili Jones breaks Women's all-time appearance record 💫",
-      "published": "2026-12-02T17:00:12+00:00"
-    },
-    {
-      "video_id": "gCU28BFsqgo",
-      "title": "Triple A | Wrexham AFC vs Portsmouth",
-      "published": "2026-12-01T20:08:01+00:00"
-    },
-    {
-      "video_id": "I5-S4rkcMQI",
-      "title": "Den Perry Did It! Actor/Comedian Ted Robbins joins Matchday Live",
-      "published": "2026-12-01T16:45:26+00:00"
-    },
-    {
-      "video_id": "-SGLmCo3K0o",
-      "title": "INTERVIEW | Jenny Sugarman after Swansea City",
-      "published": "2026-11-30T14:28:14+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (7 relevant items)",
-    "BBC Sport Championship": "OK (1 relevant items)",
-    "BBC Sport": "OK (1 relevant items)",
+    "BBC Welsh Football": "OK (6 relevant items)",
+    "BBC Sport Championship": "OK (0 relevant items)",
+    "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
-    "Wrexham AFC YouTube": "Unavailable during this update"
+    "Wrexham AFC YouTube": "OK (15 relevant items)"
   }
 }
