@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T04:20:05+00:00",
+  "updated_at": "2026-12-11T21:21:35+00:00",
   "source": "football-data.org",
   "status": "connected",
   "season": {
@@ -226,20 +226,6 @@
   ],
   "fixtures": [
     {
-      "id": 562006,
-      "home_id": 60,
-      "away_id": 404,
-      "home_crest": "https://crests.football-data.org/60.png",
-      "away_crest": "https://crests.football-data.org/404.png",
-      "home": "Bolton",
-      "away": "Wrexham",
-      "kickoff": "2026-12-11T20:00:00Z",
-      "competition": "Championship",
-      "status": "SCHEDULED",
-      "home_score": null,
-      "away_score": null
-    },
-    {
       "id": 562019,
       "home_id": 404,
       "away_id": 69,
@@ -332,6 +318,20 @@
       "home": "Middlesbrough",
       "away": "Wrexham",
       "kickoff": "2027-01-27T12:00:00Z",
+      "competition": "Championship",
+      "status": "SCHEDULED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": 562101,
+      "home_id": 76,
+      "away_id": 404,
+      "home_crest": "https://crests.football-data.org/76.png",
+      "away_crest": "https://crests.football-data.org/404.png",
+      "home": "Wolverhampton",
+      "away": "Wrexham",
+      "kickoff": "2027-01-30T12:00:00Z",
       "competition": "Championship",
       "status": "SCHEDULED",
       "home_score": null,
@@ -452,7 +452,22 @@
       "away_score": 0
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": 562006,
+      "home_id": 60,
+      "away_id": 404,
+      "home_crest": "https://crests.football-data.org/60.png",
+      "away_crest": "https://crests.football-data.org/404.png",
+      "home": "Bolton",
+      "away": "Wrexham",
+      "kickoff": "2026-12-11T20:00:00Z",
+      "competition": "Championship",
+      "status": "IN_PLAY",
+      "home_score": 1,
+      "away_score": 0
+    }
+  ],
   "squad": [
     {
       "name": "Danny Ward",

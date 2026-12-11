@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-11T04:20:04+00:00",
+  "updated_at": "2026-12-11T21:21:33+00:00",
   "news": [
+    {
+      "id": "34b8b6331e2e9708890898",
+      "title": "Wrexham searching for way back in at Bolton LIVE!",
+      "summary": "",
+      "url": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/live/560739",
+      "source": "Sky Sports",
+      "published": "2026-12-11T18:30:00+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "4e188c61bda6b6b294740d",
+      "title": "Wrexham have drawn up a striker shortlist and know what type of deal they want in January",
+      "summary": "The shortlist is reportedly in place and Wrexham know what sort of deal they want. 👀",
+      "url": "https://www.wrexhamreds.com/transfers/latest-wrexhams-january-striker-shortlist-and-preferred-loan-approach/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-11T16:24:00+00:00",
+      "category": "Transfers"
+    },
+    {
+      "id": "2e5496efd8f8859631f7d2",
+      "title": "Bolton vs Wrexham score prediction as Phil Parkinson looks to extend impressive unbeaten run",
+      "summary": "Seven unbeaten, our experts have given their prediction for tonight. Do you agree? 👀",
+      "url": "https://www.wrexhamreds.com/news/latest-bolton-vs-wrexham-score-prediction-as-phil-parkinson-looks-to-extend-impressive-unbeaten-run/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-11T15:46:51+00:00",
+      "category": "Matches"
+    },
+    {
+      "id": "eb0bd48cf2ab7e3bf3bb31",
+      "title": "Ryan Reynolds and Rob Mac make January transfer commitment to Steve Nickson at Wrexham",
+      "summary": "Exactly what Wrexham need to hear ahead of January. Now it's over to Steve Nickson. 💪",
+      "url": "https://www.wrexhamreds.com/transfers/latest-ryan-reynolds-and-rob-mac-make-january-transfer-commitment-to-steve-nickson/",
+      "source": "Wrexham Reds",
+      "published": "2026-12-11T15:23:33+00:00",
+      "category": "Transfers"
+    },
     {
       "id": "790b7690ded970cc937cc9",
       "title": "Parkinson appreciates good times after Bolton turmoil",
@@ -92,39 +128,12 @@
       "category": "Players"
     },
     {
-      "id": "a0c0101bf83a6799ceef3a",
-      "title": "Wrexham send Sam Dalby a birthday message as potential reunion with former striker approaches",
-      "summary": "Happy birthday, Sam! Who could forget that winner at Aldershot? ❤️",
-      "url": "https://www.wrexhamreds.com/features/wrexham-send-sam-dalby-a-birthday-message-as-potential-reunion-with-former-striker-approaches/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-07T19:54:45+00:00",
-      "category": "Players"
-    },
-    {
-      "id": "08ab27da5bcad8f6ef1c2f",
-      "title": "There’s something remarkable about Wrexham drawing Watford in the FA Cup dating back to the 1880s",
-      "summary": "There’s a bit more history behind this FA Cup draw than you might think. 🔴",
-      "url": "https://www.wrexhamreds.com/news/breaking-wrexhams-fa-cup-draw-against-watford-has-uncovered-a-remarkable-statistic-dating-back-to-the-1880s/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-07T19:45:34+00:00",
-      "category": "Matches"
-    },
-    {
       "id": "a30f31d365a6e9b9c26280",
       "title": "Newport to host Swansea in FA Cup third-round",
       "summary": "Newport will host Swansea in the FA Cup third-round while Wrexham will welcome Watford and Cardiff City go to MK Dons.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Welsh Football",
       "published": "2026-12-07T19:31:34+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "eb0d75e3926c4c6a87e4fb",
-      "title": "Will Arthur Okonkwo play against Wrexham for Charlton Athletic? Everything we know",
-      "summary": "Charlton have confirmed their goalkeeping situation ahead of the trip to Wrexham. Will Arthur be between the Charlton sticks? 🧤",
-      "url": "https://www.wrexhamreds.com/match-coverage/latest-will-arthur-okonkwo-play-against-wrexham-for-charlton-athletic-everything-we-know/",
-      "source": "Wrexham Reds",
-      "published": "2026-12-07T18:00:00+00:00",
       "category": "Club"
     },
     {
@@ -144,18 +153,19 @@
       "source": "BBC Welsh Football",
       "published": "2026-11-27T11:14:41+00:00",
       "category": "Club"
-    },
-    {
-      "id": "1ee4cdad1c3198206a2aaa",
-      "title": "Injuries, noise & scalps - Wrexham's season so far",
-      "summary": "Wrexham have had a slow start to the season and some off-field turbulence but having steadied the ship could they be on track for the play-offs?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8x232yy5494o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-11-10T04:13:48+00:00",
-      "category": "Injuries"
     }
   ],
   "videos": [
+    {
+      "video_id": "68sdsMA0w3Y",
+      "title": "Give the Gift of Wrexham with Rob Mac & Ryan Reynolds",
+      "published": "2026-12-11T12:02:07+00:00"
+    },
+    {
+      "video_id": "3C0fWvALnRM",
+      "title": "PRESS CONFERENCE | George Thomason ahead of Bolton Wanderers",
+      "published": "2026-12-11T10:33:20+00:00"
+    },
     {
       "video_id": "mj1nkzm8XCk",
       "title": "TRIPLE A | Wrexham AFC vs Charlton Athletic",
@@ -220,24 +230,14 @@
       "video_id": "WtjIKc-JqL0",
       "title": "PRESS CONFERENCE | Phil Parkinson ahead of Charlton Athletic",
       "published": "2026-12-07T19:49:06+00:00"
-    },
-    {
-      "video_id": "WAeC3Eax8JI",
-      "title": "HIGHLIGHTS | Cardiff Met vs Wrexham AFC Women",
-      "published": "2026-12-06T20:40:04+00:00"
-    },
-    {
-      "video_id": "eGGdNBNUGJc",
-      "title": "HOT TAKE | Cardiff Met v Wrexham",
-      "published": "2026-12-06T16:58:56+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (7 relevant items)",
+    "BBC Welsh Football": "OK (6 relevant items)",
     "BBC Sport Championship": "OK (0 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
-    "Sky Sports": "OK (0 relevant items)",
+    "Sky Sports": "OK (1 relevant items)",
     "Wrexham AFC YouTube": "OK (15 relevant items)"
   }
 }
