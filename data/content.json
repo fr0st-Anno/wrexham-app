@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-10T10:46:48+00:00",
+  "updated_at": "2026-12-11T04:20:04+00:00",
   "news": [
+    {
+      "id": "790b7690ded970cc937cc9",
+      "title": "Parkinson appreciates good times after Bolton turmoil",
+      "summary": "Wrexham boss Phil Parkinson says the struggles he experienced during his three years as Bolton Wanderers manager help him to appreciate the good times in his career.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1j6yn07xjko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-10T16:57:25+00:00",
+      "category": "Club"
+    },
     {
       "id": "524655a29cf74f6e0fd58e",
       "title": "Henrik Pedersen could bring something entirely different to Phil Parkinson’s Wrexham coaching staff",
@@ -148,6 +157,21 @@
   ],
   "videos": [
     {
+      "video_id": "mj1nkzm8XCk",
+      "title": "TRIPLE A | Wrexham AFC vs Charlton Athletic",
+      "published": "2026-12-10T21:09:58+00:00"
+    },
+    {
+      "video_id": "Um7GmMxTv_8",
+      "title": "PRESS CONFERENCE | Phil Parkinson ahead of Bolton Wanderers",
+      "published": "2026-12-10T17:46:44+00:00"
+    },
+    {
+      "video_id": "1Y-p8pXpF7A",
+      "title": "Rob Mac and Ryan Reynolds’ Not-So-Secret Santa | Firefox",
+      "published": "2026-12-10T14:00:22+00:00"
+    },
+    {
       "video_id": "jfUm0_XtsYE",
       "title": "This Christmas, We're Together ❤️",
       "published": "2026-12-09T15:38:08+00:00"
@@ -206,26 +230,11 @@
       "video_id": "eGGdNBNUGJc",
       "title": "HOT TAKE | Cardiff Met v Wrexham",
       "published": "2026-12-06T16:58:56+00:00"
-    },
-    {
-      "video_id": "zTANrnxbsks",
-      "title": "HIGHLIGHTS | Norwich City vs Wrexham AFC",
-      "published": "2026-12-06T00:00:13+00:00"
-    },
-    {
-      "video_id": "Kl0kGgsOaVQ",
-      "title": "INTERVIEW | Lewis O'Brien after Norwich City",
-      "published": "2026-12-05T19:08:29+00:00"
-    },
-    {
-      "video_id": "I4yRd_vYH7o",
-      "title": "HOT TAKE | Norwich City v Wrexham",
-      "published": "2026-12-05T17:36:24+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (6 relevant items)",
+    "BBC Welsh Football": "OK (7 relevant items)",
     "BBC Sport Championship": "OK (0 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
