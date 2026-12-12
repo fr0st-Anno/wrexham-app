@@ -1,14 +1,32 @@
 {
-  "updated_at": "2026-12-11T21:21:33+00:00",
+  "updated_at": "2026-12-12T11:29:02+00:00",
   "news": [
     {
-      "id": "34b8b6331e2e9708890898",
-      "title": "Wrexham searching for way back in at Bolton LIVE!",
-      "summary": "",
-      "url": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/live/560739",
-      "source": "Sky Sports",
-      "published": "2026-12-11T18:30:00+00:00",
+      "id": "a55ec2ca8f0a44e89caaca",
+      "title": "Parkinson criticises referee in Wrexham defeat by Bolton",
+      "summary": "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md7zdemw3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-11T23:08:22+00:00",
       "category": "Club"
+    },
+    {
+      "id": "f2754d0159718ae7335c42",
+      "title": "'Not sure how he gets games!' - Parkinson criticises ref after Wrexham denied pen",
+      "summary": "Wrexham manager Phil Parkinson criticised referee Gavin Ward in his post-match interview after his side were denied a penalty during their 1-0 defeat to Bolton.",
+      "url": "https://www.skysports.com/football/news/11095/13622866/wrexham-phil-parkinson-criticises-referee-gavin-ward-after-penalty-appeal-controversially-turned-down-in-defeat-to-bolton",
+      "source": "Sky Sports",
+      "published": "2026-12-11T23:00:00+00:00",
+      "category": "Matches"
+    },
+    {
+      "id": "1967de9769539d9a90ceb6",
+      "title": "Iling-Junior fires Bolton past Wrexham - and to fourth straight win",
+      "summary": "Bolton secured a fourth straight Championship win for the first time since March 2013 as they beat Wrexham 1-0 on Friday night.",
+      "url": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/report/560739",
+      "source": "Sky Sports",
+      "published": "2026-12-11T22:00:00+00:00",
+      "category": "Matches"
     },
     {
       "id": "4e188c61bda6b6b294740d",
@@ -157,6 +175,26 @@
   ],
   "videos": [
     {
+      "video_id": "_la6Pe7f-2c",
+      "title": "HIGHLIGHTS | Bolton Wanderers vs Wrexham AFC",
+      "published": "2026-12-12T00:00:22+00:00"
+    },
+    {
+      "video_id": "x3q-OjtKJt0",
+      "title": "INTERVIEW | Ben Whiteman after Bolton Wanderers",
+      "published": "2026-12-11T22:54:15+00:00"
+    },
+    {
+      "video_id": "7L49jCStM7U",
+      "title": "INTERVIEW | Phil Parkinson after Bolton Wanderers",
+      "published": "2026-12-11T22:51:15+00:00"
+    },
+    {
+      "video_id": "TjsJIjerZIg",
+      "title": "HOT TAKE | Bolton Wanderers v Wrexham",
+      "published": "2026-12-11T22:09:34+00:00"
+    },
+    {
       "video_id": "68sdsMA0w3Y",
       "title": "Give the Gift of Wrexham with Rob Mac & Ryan Reynolds",
       "published": "2026-12-11T12:02:07+00:00"
@@ -210,34 +248,14 @@
       "video_id": "afliJ_d7V50",
       "title": "INTERVIEW | David Jones after Charlton Athletic",
       "published": "2026-12-08T22:34:23+00:00"
-    },
-    {
-      "video_id": "ksy3YhApZmk",
-      "title": "Wrexham Match Day Live - Wrexham vs Charlton Athletic",
-      "published": "2026-12-08T22:25:19+00:00"
-    },
-    {
-      "video_id": "UM0hfxuwDXg",
-      "title": "HOT TAKE | Wrexham v Charlton Athletic",
-      "published": "2026-12-08T21:46:17+00:00"
-    },
-    {
-      "video_id": "CfTLzTZsjts",
-      "title": "PRESS CONFERENCE | George Dobson ahead of Charlton Athletic",
-      "published": "2026-12-08T12:32:23+00:00"
-    },
-    {
-      "video_id": "WtjIKc-JqL0",
-      "title": "PRESS CONFERENCE | Phil Parkinson ahead of Charlton Athletic",
-      "published": "2026-12-07T19:49:06+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (6 relevant items)",
-    "BBC Sport Championship": "OK (0 relevant items)",
-    "BBC Sport": "OK (0 relevant items)",
-    "Sky Sports": "OK (1 relevant items)",
+    "BBC Welsh Football": "OK (7 relevant items)",
+    "BBC Sport Championship": "OK (1 relevant items)",
+    "BBC Sport": "OK (1 relevant items)",
+    "Sky Sports": "OK (2 relevant items)",
     "Wrexham AFC YouTube": "OK (15 relevant items)"
   }
 }
