@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:15:37+00:00",
+  "updated_at": "2026-12-13T18:23:18+00:00",
   "source": "football-data.org",
   "status": "connected",
   "season": {
@@ -108,6 +108,15 @@
     },
     {
       "position": 12,
+      "team_id": 68,
+      "crest": "https://crests.football-data.org/68.png",
+      "team": "Norwich",
+      "played": 21,
+      "goal_difference": 9,
+      "points": 29
+    },
+    {
+      "position": 13,
       "team_id": 404,
       "crest": "https://crests.football-data.org/404.png",
       "team": "Wrexham",
@@ -116,7 +125,7 @@
       "points": 29
     },
     {
-      "position": 13,
+      "position": 14,
       "team_id": 325,
       "crest": "https://crests.football-data.org/325.png",
       "team": "Portsmouth",
@@ -125,22 +134,13 @@
       "points": 29
     },
     {
-      "position": 14,
+      "position": 15,
       "team_id": 59,
       "crest": "https://crests.football-data.org/59.png",
       "team": "Blackburn",
       "played": 21,
       "goal_difference": -2,
       "points": 29
-    },
-    {
-      "position": 15,
-      "team_id": 68,
-      "crest": "https://crests.football-data.org/68.png",
-      "team": "Norwich",
-      "played": 20,
-      "goal_difference": 9,
-      "points": 28
     },
     {
       "position": 16,
@@ -174,9 +174,9 @@
       "team_id": 1126,
       "crest": "https://crests.football-data.org/1126.png",
       "team": "Lincoln City",
-      "played": 20,
+      "played": 21,
       "goal_difference": -15,
-      "points": 19
+      "points": 20
     },
     {
       "position": 20,
