@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-13T18:23:16+00:00",
+  "updated_at": "2026-12-14T08:15:07+00:00",
   "news": [
     {
-      "id": "a55ec2ca8f0a44e89caaca",
+      "id": "1da05750d9ffcf669c1f26",
       "title": "Parkinson criticises referee in Wrexham defeat by Bolton",
       "summary": "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c60md7zdemw3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
+      "source": "BBC Sport Championship",
       "published": "2026-12-11T23:08:22+00:00",
       "category": "Club"
     },
@@ -157,6 +157,11 @@
   ],
   "videos": [
     {
+      "video_id": "Ex-kGRk5On4",
+      "title": "HIGHLIGHTS | Wrexham Foresters vs Wrexham AFC Women",
+      "published": "2026-12-13T19:00:16+00:00"
+    },
+    {
       "video_id": "YQpl3Z05viA",
       "title": "INTERVIEW | Jenny Sugarman after Wrexham Foresters",
       "published": "2026-12-13T17:10:58+00:00"
@@ -225,16 +230,11 @@
       "video_id": "GtpH1XmNagk",
       "title": "Y CHWIBAN TERFYNOL | Wrecsam yn erbyn Charlton Athletic",
       "published": "2026-12-08T22:41:12+00:00"
-    },
-    {
-      "video_id": "qcccklV-1HI",
-      "title": "INTERVIEW | George Thomason after Charlton Athletic",
-      "published": "2026-12-08T22:40:32+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (7 relevant items)",
+    "BBC Welsh Football": "Unavailable during this update",
     "BBC Sport Championship": "OK (1 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
