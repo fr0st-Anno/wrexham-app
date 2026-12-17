@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-17T09:39:11+00:00",
+  "updated_at": "2026-12-17T16:28:49+00:00",
   "news": [
+    {
+      "id": "f5cf0899337677fa7755cf",
+      "title": "Moore not concerned by Wrexham goal drought",
+      "summary": "Wrexham striker Kieffer Moore says he is not overly concerned by his recent lack of goals and insists he will continue working hard for the team.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjvg22q3g543o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-17T15:29:02+00:00",
+      "category": "Players"
+    },
     {
       "id": "a55ec2ca8f0a44e89caaca",
       "title": "Parkinson criticises referee in Wrexham defeat by Bolton",
@@ -80,15 +89,6 @@
       "url": "https://www.wrexhamreds.com/features/phil-parkinson-is-turning-the-racecourse-into-a-fortress-and-the-numbers-prove-it/",
       "source": "Wrexham Reds",
       "published": "2026-12-09T15:27:08+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "5bb3312c236748ac45688f",
-      "title": "Greedy Wrexham take nothing for granted amid upturn",
-      "summary": "\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-12-08T22:48:02+00:00",
       "category": "Club"
     },
     {
