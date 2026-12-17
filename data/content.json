@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:28:49+00:00",
+  "updated_at": "2026-12-17T20:45:00+00:00",
   "news": [
     {
       "id": "f5cf0899337677fa7755cf",
@@ -148,6 +148,11 @@
   ],
   "videos": [
     {
+      "video_id": "iHgTh-s2pWI",
+      "title": "PRESS CONFERENCE | Phil Parkinson ahead of QPR",
+      "published": "2026-12-17T17:55:23+00:00"
+    },
+    {
       "video_id": "TETjANwKMTw",
       "title": "TRIPLE A | Bolton Wanderers vs Wrexham AFC",
       "published": "2026-12-14T11:51:20+00:00"
@@ -216,18 +221,13 @@
       "video_id": "jfUm0_XtsYE",
       "title": "This Christmas, We're Together ❤️",
       "published": "2026-12-09T15:38:08+00:00"
-    },
-    {
-      "video_id": "mK5qW_YZrtQ",
-      "title": "HIGHLIGHTS | Wrexham AFC vs Charlton Athletic",
-      "published": "2026-12-09T00:00:20+00:00"
     }
   ],
   "sources": {
-    "Wrexham Reds": "OK (10 relevant items)",
+    "Wrexham Reds": "Unavailable during this update",
     "BBC Welsh Football": "OK (6 relevant items)",
     "BBC Sport Championship": "OK (0 relevant items)",
-    "BBC Sport": "OK (0 relevant items)",
+    "BBC Sport": "OK (1 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
     "Wrexham AFC YouTube": "OK (15 relevant items)"
   }
