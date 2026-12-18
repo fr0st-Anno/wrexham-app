@@ -130,3 +130,7 @@ body{background:var(--paper);color:var(--ink)}
 
 /* Compact appearance switch at the end of the header controls. */
 .theme-toggle{order:2;justify-content:center;min-width:44px;min-height:44px;font-size:23px;line-height:1;padding:8px}
+
+/* Match-specific Danish TV guide links on Home and Matches. */
+.denmark-watch{margin:.75rem 0 0;font-size:.875rem;line-height:1.45}
+.denmark-watch a{color:inherit;text-decoration:underline;text-underline-offset:.18em}

@@ -11,7 +11,7 @@ function renderHome(){
   const match=$('#homeMatch'),standing=$('#homeStanding'),result=$('#homeResult');
   match.replaceChildren();standing.replaceChildren();result.replaceChildren();
   const next=futureFixtures()[0];
-  if(next){safeText(match,'p','fixture-matchdate',fixtureDate(next));match.append(matchTeams(next))}
+  if(next){safeText(match,'p','fixture-matchdate',fixtureDate(next));match.append(matchTeams(next));appendDanishViewing(match,next)}
   else safeText(match,'p','',sports.updated_at?'No upcoming fixture supplied.':'Match information is unavailable.');
   const table=sports.standings.find(r=>/wrexham/i.test(r.team||''));
   if(table){safeText(standing,'strong','home-position',String(table.position));safeText(standing,'p','',`${table.points} points · ${table.played} played · GD ${table.goal_difference}`)}
