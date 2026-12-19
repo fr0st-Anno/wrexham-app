@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:53:22+00:00",
+  "updated_at": "2026-12-19T01:12:29+00:00",
   "source": "football-data.org",
   "status": "connected",
   "season": {
@@ -27,21 +27,21 @@
     },
     {
       "position": 3,
+      "team_id": 74,
+      "crest": "https://crests.football-data.org/74.png",
+      "team": "West Brom",
+      "played": 22,
+      "goal_difference": 14,
+      "points": 42
+    },
+    {
+      "position": 4,
       "team_id": 70,
       "crest": "https://crests.football-data.org/70.png",
       "team": "Stoke",
       "played": 21,
       "goal_difference": 7,
       "points": 41
-    },
-    {
-      "position": 4,
-      "team_id": 74,
-      "crest": "https://crests.football-data.org/74.png",
-      "team": "West Brom",
-      "played": 21,
-      "goal_difference": 12,
-      "points": 39
     },
     {
       "position": 5,
@@ -75,8 +75,8 @@
       "team_id": 356,
       "crest": "https://crests.football-data.org/356.png",
       "team": "Sheffield Utd",
-      "played": 21,
-      "goal_difference": 9,
+      "played": 22,
+      "goal_difference": 7,
       "points": 32
     },
     {
