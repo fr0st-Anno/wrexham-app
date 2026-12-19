@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-19T17:51:32+00:00",
+  "updated_at": "2026-12-19T21:10:39+00:00",
   "news": [
+    {
+      "id": "018d9a43554484c7470c15",
+      "title": "Parkinson's delight as Wrexham duo earn rewards",
+      "summary": "Phil Parkinson shared his delight for goal scorers Issa Kabore and Kieffer Moore as the Wrexham boss revealed co-owner Ryan Reynolds addressed players prior to his side's 2-1 win over Queens Park Rangers.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqdr1rmejek7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-19T18:06:28+00:00",
+      "category": "Matches"
+    },
     {
       "id": "f5cf0899337677fa7755cf",
       "title": "Moore not concerned by Wrexham goal drought",
@@ -139,14 +148,34 @@
   ],
   "videos": [
     {
-      "video_id": "ZygBjCJdqMI",
-      "title": "HOT TAKE | Wrexham v QPR",
-      "published": "2026-12-19T17:07:19+00:00"
+      "video_id": "drl3I_Zgrps",
+      "title": "Y CHWIBAN TERFYNOL | Wrecsam yn erbyn QPR",
+      "published": "2026-12-19T19:02:55+00:00"
+    },
+    {
+      "video_id": "Uf4RzcRFn1U",
+      "title": "INTERVIEW | Kieffer Moore after Queens Park Rangers",
+      "published": "2026-12-19T18:34:19+00:00"
+    },
+    {
+      "video_id": "UL1KfdoyPFA",
+      "title": "INTERVIEW | Issa Kaboré after Queens Park Rangers",
+      "published": "2026-12-19T18:33:51+00:00"
+    },
+    {
+      "video_id": "d3H9Tn0KX3A",
+      "title": "INTERVIEW | Phil Parkinson after Queens Park Rangers",
+      "published": "2026-12-19T18:30:05+00:00"
     },
     {
       "video_id": "r5jVFSSKnoM",
       "title": "Wrexham Match Day Live - Wrexham vs Queens Park Rangers",
-      "published": "2026-07-15T12:04:07+00:00"
+      "published": "2026-12-19T17:50:27+00:00"
+    },
+    {
+      "video_id": "ZygBjCJdqMI",
+      "title": "HOT TAKE | Wrexham v QPR",
+      "published": "2026-12-19T17:07:19+00:00"
     },
     {
       "video_id": "0YL5ALbA7nI",
@@ -192,31 +221,11 @@
       "video_id": "7L49jCStM7U",
       "title": "INTERVIEW | Phil Parkinson after Bolton Wanderers",
       "published": "2026-12-11T22:51:15+00:00"
-    },
-    {
-      "video_id": "TjsJIjerZIg",
-      "title": "HOT TAKE | Bolton Wanderers v Wrexham",
-      "published": "2026-12-11T22:09:34+00:00"
-    },
-    {
-      "video_id": "68sdsMA0w3Y",
-      "title": "Give the Gift of Wrexham with Rob Mac & Ryan Reynolds",
-      "published": "2026-12-11T12:02:07+00:00"
-    },
-    {
-      "video_id": "3C0fWvALnRM",
-      "title": "PRESS CONFERENCE | George Thomason ahead of Bolton Wanderers",
-      "published": "2026-12-11T10:33:20+00:00"
-    },
-    {
-      "video_id": "mj1nkzm8XCk",
-      "title": "TRIPLE A | Wrexham AFC vs Charlton Athletic",
-      "published": "2026-12-10T21:09:58+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (5 relevant items)",
+    "BBC Welsh Football": "OK (6 relevant items)",
     "BBC Sport Championship": "OK (0 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
