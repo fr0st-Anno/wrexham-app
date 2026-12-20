@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:04:29+00:00",
+  "updated_at": "2026-12-20T19:58:48+00:00",
   "news": [
     {
       "id": "4a5c64cba753ed2bbbc350",
@@ -157,6 +157,16 @@
   ],
   "videos": [
     {
+      "video_id": "u72q1_Vqxj0",
+      "title": "HIGHLIGHTS | Swansea City vs Wrexham AFC Women",
+      "published": "2026-12-20T18:13:23+00:00"
+    },
+    {
+      "video_id": "F1xcib5C76Y",
+      "title": "HiOT TAKE | Swansea City v Wrexham",
+      "published": "2026-12-20T16:01:38+00:00"
+    },
+    {
       "video_id": "tcGDCx3r9vI",
       "title": "HIGHLIGHTS | Wrexham AFC vs Queens Park Rangers",
       "published": "2026-12-20T00:00:07+00:00"
@@ -220,16 +230,6 @@
       "video_id": "zoj0jfO1S1M",
       "title": "HOT TAKE | Wrexham Foresters v Wrexham",
       "published": "2026-12-13T15:50:44+00:00"
-    },
-    {
-      "video_id": "_la6Pe7f-2c",
-      "title": "HIGHLIGHTS | Bolton Wanderers vs Wrexham AFC",
-      "published": "2026-12-12T00:00:22+00:00"
-    },
-    {
-      "video_id": "x3q-OjtKJt0",
-      "title": "INTERVIEW | Ben Whiteman after Bolton Wanderers",
-      "published": "2026-12-11T22:54:15+00:00"
     }
   ],
   "sources": {
