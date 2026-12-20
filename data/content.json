@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-19T23:58:56+00:00",
+  "updated_at": "2026-12-20T04:48:32+00:00",
   "news": [
+    {
+      "id": "4a5c64cba753ed2bbbc350",
+      "title": "Reynolds chat inspires Kabore's first Wrexham goal",
+      "summary": "Former Manchester City wing-back Issa Kabore reveals he spoke with co-owner Ryan Reynolds before and after Wrexham's 2-1 win over QPR.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8p3v3p5ln52o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-20T04:40:20+00:00",
+      "category": "Matches"
+    },
     {
       "id": "018d9a43554484c7470c15",
       "title": "Parkinson's delight as Wrexham duo earn rewards",
@@ -148,6 +157,11 @@
   ],
   "videos": [
     {
+      "video_id": "tcGDCx3r9vI",
+      "title": "HIGHLIGHTS | Wrexham AFC vs Queens Park Rangers",
+      "published": "2026-12-20T00:00:07+00:00"
+    },
+    {
       "video_id": "drl3I_Zgrps",
       "title": "Y CHWIBAN TERFYNOL | Wrecsam yn erbyn QPR",
       "published": "2026-12-19T19:02:55+00:00"
@@ -216,16 +230,11 @@
       "video_id": "x3q-OjtKJt0",
       "title": "INTERVIEW | Ben Whiteman after Bolton Wanderers",
       "published": "2026-12-11T22:54:15+00:00"
-    },
-    {
-      "video_id": "7L49jCStM7U",
-      "title": "INTERVIEW | Phil Parkinson after Bolton Wanderers",
-      "published": "2026-12-11T22:51:15+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (6 relevant items)",
+    "BBC Welsh Football": "OK (7 relevant items)",
     "BBC Sport Championship": "OK (0 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
