@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-26T15:14:18+00:00",
+  "updated_at": "2026-12-26T19:40:19+00:00",
   "news": [
+    {
+      "id": "997b89b9962c3ef46cf2c0",
+      "title": "Consistency key as Wrexham spoil Stoke's party",
+      "summary": "Phil Parkinson says Wrexham's consistency has been key to their improved run of form after they ended Stoke City's five-game home winning run.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmz77q5ng99po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-26T18:01:35+00:00",
+      "category": "Club"
+    },
     {
       "id": "e2779273551779a3b1a882",
       "title": "Parkinson welcomes Keillor-Dunn's Wrexham return",
@@ -139,6 +148,21 @@
   ],
   "videos": [
     {
+      "video_id": "C7qsJUyjuso",
+      "title": "INTERVIEW | Nathan Broadhead after Stoke City",
+      "published": "2026-12-26T18:07:30+00:00"
+    },
+    {
+      "video_id": "wl5OJF8zVCI",
+      "title": "INTERVIEW | Phil Parkinson after Stoke City",
+      "published": "2026-12-26T18:07:25+00:00"
+    },
+    {
+      "video_id": "0Y42j_mAn5g",
+      "title": "HOT TAKE | Stoke City v Wrexham",
+      "published": "2026-12-26T17:14:39+00:00"
+    },
+    {
       "video_id": "-RLRQuNsC5Q",
       "title": "PRESS CONFERENCE | Jacques Ekomié ahead of Stoke City",
       "published": "2026-12-26T08:47:53+00:00"
@@ -197,26 +221,11 @@
       "video_id": "r5jVFSSKnoM",
       "title": "Wrexham Match Day Live - Wrexham vs Queens Park Rangers",
       "published": "2026-12-19T17:50:27+00:00"
-    },
-    {
-      "video_id": "ZygBjCJdqMI",
-      "title": "HOT TAKE | Wrexham v QPR",
-      "published": "2026-12-19T17:07:19+00:00"
-    },
-    {
-      "video_id": "0YL5ALbA7nI",
-      "title": "PRESS CONFERENCE | Kieffer Moore ahead of QPR",
-      "published": "2026-12-18T13:00:01+00:00"
-    },
-    {
-      "video_id": "iHgTh-s2pWI",
-      "title": "PRESS CONFERENCE | Phil Parkinson ahead of QPR",
-      "published": "2026-12-17T17:55:23+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (5 relevant items)",
+    "BBC Welsh Football": "OK (6 relevant items)",
     "BBC Sport Championship": "OK (1 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
