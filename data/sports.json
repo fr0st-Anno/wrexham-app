@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:40:21+00:00",
+  "updated_at": "2026-12-26T23:36:27+00:00",
   "source": "football-data.org",
   "status": "connected",
   "season": {
@@ -340,20 +340,6 @@
   ],
   "results": [
     {
-      "id": 562032,
-      "home_id": 70,
-      "away_id": 404,
-      "home_crest": "https://crests.football-data.org/70.png",
-      "away_crest": "https://crests.football-data.org/404.png",
-      "home": "Stoke",
-      "away": "Wrexham",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "competition": "Championship",
-      "status": "FINISHED",
-      "home_score": 1,
-      "away_score": 2
-    },
-    {
       "id": 562019,
       "home_id": 404,
       "away_id": 69,
@@ -450,9 +436,38 @@
       "status": "FINISHED",
       "home_score": 0,
       "away_score": 1
+    },
+    {
+      "id": 561933,
+      "home_id": 404,
+      "away_id": 76,
+      "home_crest": "https://crests.football-data.org/404.png",
+      "away_crest": "https://crests.football-data.org/76.png",
+      "home": "Wrexham",
+      "away": "Wolverhampton",
+      "kickoff": "2026-11-07T12:30:00Z",
+      "competition": "Championship",
+      "status": "FINISHED",
+      "home_score": 1,
+      "away_score": 1
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": 562032,
+      "home_id": 70,
+      "away_id": 404,
+      "home_crest": "https://crests.football-data.org/70.png",
+      "away_crest": "https://crests.football-data.org/404.png",
+      "home": "Stoke",
+      "away": "Wrexham",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "competition": "Championship",
+      "status": "SCHEDULED",
+      "home_score": null,
+      "away_score": null
+    }
+  ],
   "squad": [
     {
       "name": "Danny Ward",
