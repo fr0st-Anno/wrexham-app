@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:32:39+00:00",
+  "updated_at": "2026-12-26T15:14:18+00:00",
   "news": [
     {
       "id": "e2779273551779a3b1a882",
@@ -27,15 +27,6 @@
       "source": "BBC Welsh Football",
       "published": "2026-12-19T18:06:28+00:00",
       "category": "Matches"
-    },
-    {
-      "id": "f5cf0899337677fa7755cf",
-      "title": "Moore not concerned by Wrexham goal drought",
-      "summary": "Wrexham striker Kieffer Moore says he is not overly concerned by his recent lack of goals and insists he will continue working hard for the team.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjvg22q3g543o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-12-17T15:29:02+00:00",
-      "category": "Players"
     },
     {
       "id": "4e188c61bda6b6b294740d",
@@ -148,6 +139,11 @@
   ],
   "videos": [
     {
+      "video_id": "-RLRQuNsC5Q",
+      "title": "PRESS CONFERENCE | Jacques Ekomié ahead of Stoke City",
+      "published": "2026-12-26T08:47:53+00:00"
+    },
+    {
       "video_id": "eAppBtfjyGE",
       "title": "PRESS CONFERENCE | Phil Parkinson ahead of Stoke City",
       "published": "2026-12-24T15:37:26+00:00"
@@ -216,16 +212,11 @@
       "video_id": "iHgTh-s2pWI",
       "title": "PRESS CONFERENCE | Phil Parkinson ahead of QPR",
       "published": "2026-12-17T17:55:23+00:00"
-    },
-    {
-      "video_id": "TETjANwKMTw",
-      "title": "TRIPLE A | Bolton Wanderers vs Wrexham AFC",
-      "published": "2026-12-14T11:51:20+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (6 relevant items)",
+    "BBC Welsh Football": "OK (5 relevant items)",
     "BBC Sport Championship": "OK (1 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",

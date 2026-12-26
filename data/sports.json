@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:32:41+00:00",
+  "updated_at": "2026-12-26T15:14:20+00:00",
   "source": "football-data.org",
   "status": "connected",
   "season": {
@@ -12,8 +12,8 @@
       "team_id": 343,
       "crest": "https://crests.football-data.org/343.png",
       "team": "Middlesbrough",
-      "played": 22,
-      "goal_difference": 17,
+      "played": 23,
+      "goal_difference": 16,
       "points": 45
     },
     {
@@ -63,6 +63,15 @@
     },
     {
       "position": 7,
+      "team_id": 356,
+      "crest": "https://crests.football-data.org/356.png",
+      "team": "Sheffield Utd",
+      "played": 23,
+      "goal_difference": 8,
+      "points": 35
+    },
+    {
+      "position": 8,
       "team_id": 72,
       "crest": "https://crests.football-data.org/72.png",
       "team": "Swansea",
@@ -71,7 +80,7 @@
       "points": 35
     },
     {
-      "position": 8,
+      "position": 9,
       "team_id": 563,
       "crest": "https://crests.football-data.org/563.png",
       "team": "West Ham",
@@ -80,7 +89,16 @@
       "points": 34
     },
     {
-      "position": 9,
+      "position": 10,
+      "team_id": 60,
+      "crest": "https://crests.football-data.org/60.png",
+      "team": "Bolton",
+      "played": 23,
+      "goal_difference": -5,
+      "points": 33
+    },
+    {
+      "position": 11,
       "team_id": 68,
       "crest": "https://crests.football-data.org/68.png",
       "team": "Norwich",
@@ -89,16 +107,7 @@
       "points": 32
     },
     {
-      "position": 10,
-      "team_id": 356,
-      "crest": "https://crests.football-data.org/356.png",
-      "team": "Sheffield Utd",
-      "played": 22,
-      "goal_difference": 7,
-      "points": 32
-    },
-    {
-      "position": 11,
+      "position": 12,
       "team_id": 69,
       "crest": "https://crests.football-data.org/69.png",
       "team": "QPR",
@@ -107,22 +116,13 @@
       "points": 32
     },
     {
-      "position": 12,
+      "position": 13,
       "team_id": 404,
       "crest": "https://crests.football-data.org/404.png",
       "team": "Wrexham",
       "played": 22,
       "goal_difference": 2,
       "points": 32
-    },
-    {
-      "position": 13,
-      "team_id": 60,
-      "crest": "https://crests.football-data.org/60.png",
-      "team": "Bolton",
-      "played": 22,
-      "goal_difference": -6,
-      "points": 30
     },
     {
       "position": 14,
@@ -210,8 +210,8 @@
       "team_id": 328,
       "crest": "https://crests.football-data.org/328.png",
       "team": "Burnley",
-      "played": 22,
-      "goal_difference": -13,
+      "played": 23,
+      "goal_difference": -14,
       "points": 17
     },
     {
@@ -225,20 +225,6 @@
     }
   ],
   "fixtures": [
-    {
-      "id": 562032,
-      "home_id": 70,
-      "away_id": 404,
-      "home_crest": "https://crests.football-data.org/70.png",
-      "away_crest": "https://crests.football-data.org/404.png",
-      "home": "Stoke",
-      "away": "Wrexham",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "competition": "Championship",
-      "status": "SCHEDULED",
-      "home_score": null,
-      "away_score": null
-    },
     {
       "id": 562044,
       "home_id": 404,
@@ -332,6 +318,20 @@
       "home": "Wrexham",
       "away": "Lincoln City",
       "kickoff": "2027-02-06T12:30:00Z",
+      "competition": "Championship",
+      "status": "SCHEDULED",
+      "home_score": null,
+      "away_score": null
+    },
+    {
+      "id": 562129,
+      "home_id": 404,
+      "away_id": 563,
+      "home_crest": "https://crests.football-data.org/404.png",
+      "away_crest": "https://crests.football-data.org/563.png",
+      "home": "Wrexham",
+      "away": "West Ham",
+      "kickoff": "2027-02-13T15:00:00Z",
       "competition": "Championship",
       "status": "SCHEDULED",
       "home_score": null,
@@ -452,7 +452,22 @@
       "away_score": 1
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "id": 562032,
+      "home_id": 70,
+      "away_id": 404,
+      "home_crest": "https://crests.football-data.org/70.png",
+      "away_crest": "https://crests.football-data.org/404.png",
+      "home": "Stoke",
+      "away": "Wrexham",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "competition": "Championship",
+      "status": "SCHEDULED",
+      "home_score": null,
+      "away_score": null
+    }
+  ],
   "squad": [
     {
       "name": "Danny Ward",
