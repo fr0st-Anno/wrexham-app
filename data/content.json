@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:24:51+00:00",
+  "updated_at": "2026-12-28T01:39:19+00:00",
   "news": [
     {
       "id": "997b89b9962c3ef46cf2c0",
@@ -148,6 +148,11 @@
   ],
   "videos": [
     {
+      "video_id": "W-0tnRXxlSs",
+      "title": "TRIPLE A | Stoke City vs Wrexham AFC",
+      "published": "2026-12-27T21:34:22+00:00"
+    },
+    {
       "video_id": "mwwhCtEfmts",
       "title": "HIGHLIGHTS | Stoke City vs Wrexham AFC",
       "published": "2026-12-27T00:00:32+00:00"
@@ -216,15 +221,10 @@
       "video_id": "UL1KfdoyPFA",
       "title": "INTERVIEW | Issa Kaboré after Queens Park Rangers",
       "published": "2026-12-19T18:33:51+00:00"
-    },
-    {
-      "video_id": "d3H9Tn0KX3A",
-      "title": "INTERVIEW | Phil Parkinson after Queens Park Rangers",
-      "published": "2026-12-19T18:30:05+00:00"
     }
   ],
   "sources": {
-    "Wrexham Reds": "Unavailable during this update",
+    "Wrexham Reds": "OK (10 relevant items)",
     "BBC Welsh Football": "OK (6 relevant items)",
     "BBC Sport Championship": "OK (1 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
