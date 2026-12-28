@@ -142,9 +142,35 @@ let sports={updated_at:null,standings:[],fixtures:[],results:[],squad:[],source:
 let sportsHealth={status:'unknown'};
 const sportsStale=()=>!!sports.updated_at && (!Number.isFinite(Date.parse(sports.updated_at)) || Date.now()-Date.parse(sports.updated_at)>2*60*60*1000);
 const futureFixtures=()=>sports.fixtures.filter(m=>['TIMED','SCHEDULED'].includes(m.status)&&Date.parse(m.kickoff)>=Date.now());
-const matchState=m=>({TIMED:'Scheduled',SCHEDULED:'Time to be confirmed',POSTPONED:'Postponed · new date awaited',CANCELLED:'Cancelled',SUSPENDED:'Suspended',IN_PLAY:'In progress · delayed update',PAUSED:'Half-time · delayed update',FINISHED:'Full time'}[m.status]||'Awaiting provider update');
+// Club-confirmed fixtures with a match-specific Danish watch guide. Match both
+// provider ID and UTC time, so a reschedule cannot reuse an old listing.
+const danishMatchGuide=new Map([
+  [562019,{kickoff:'2026-12-19T15:00:00Z',source:'https://www.qpr.co.uk/news/2026/december/09/ticket-info-wrexham/',guide:'https://sendeplan.dk/event/wrexham-qpr-19-12-2026/',broadcaster:'Viaplay'}],
+]);
+const danishKickoffFormatter=new Intl.DateTimeFormat('en-GB',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:'Europe/Copenhagen'});
+function verifiedDanishFixture(m,now=Date.now()){
+  const entry=danishMatchGuide.get(Number(m.id)), kickoff=Date.parse(m.kickoff);
+  if(!entry||!['TIMED','SCHEDULED'].includes(m.status)||!(kickoff>now)||kickoff!==Date.parse(entry.kickoff))return null;
+  return entry;
+}
+function appendDanishViewing(parent,m){
+  const entry=verifiedDanishFixture(m);
+  const href=safeHttp(entry?.guide);
+  if(!href)return;
+  const line=el('p','denmark-watch');
+  const link=safeText(line,'a','',`Denmark TV guide: ${entry.broadcaster} ↗`);
+  link.href=href;link.target='_blank';link.rel='noopener noreferrer';
+  parent.append(line);
+}
+const matchState=m=>verifiedDanishFixture(m)?'Kick-off confirmed':({TIMED:'Scheduled',SCHEDULED:'Time to be confirmed',POSTPONED:'Postponed · new date awaited',CANCELLED:'Cancelled',SUSPENDED:'Suspended',IN_PLAY:'In progress · delayed update',PAUSED:'Half-time · delayed update',FINISHED:'Full time'}[m.status]||'Awaiting provider update');
 const scoreText=m=>m.home_score==null||m.away_score==null?'—':`${m.home_score} : ${m.away_score}`;
-function fixtureDate(m){return m.status==='TIMED'||m.status==='FINISHED'?formatKickoff(m.kickoff):['POSTPONED','CANCELLED','SUSPENDED'].includes(m.status)?'Date to be confirmed':`${shortDate(m.kickoff)} · ${matchState(m)}`}
+function fixtureDate(m){
+  const kickoff=Date.parse(m.kickoff);
+  if((m.status==='TIMED'||verifiedDanishFixture(m))&&Number.isFinite(kickoff))return `${danishKickoffFormatter.format(kickoff)} · Denmark time`;
+  if(m.status==='FINISHED')return formatKickoff(m.kickoff);
+  if(['POSTPONED','CANCELLED','SUSPENDED'].includes(m.status))return 'Date to be confirmed';
+  return `${shortDate(m.kickoff)} · ${matchState(m)}`;
+}
 
 function teamLabel(name, crest){
   const label=el('span','team-label');
@@ -191,7 +217,7 @@ function resultsPanel(){const target=$('#recentResults');target.replaceChildren(
   for(const m of sports.results.slice(0,8)){const card=el('div','result-row');const teams=el('div');teams.append(matchTeams(m));safeText(teams,'span','',`${formatKickoff(m.kickoff)} · Full time`);card.append(resultBadge(m));card.prepend(teams);target.append(card)}
 }
 function nextMatchPanel(){const target=$('#nextMatch');target.replaceChildren();const m=futureFixtures()[0];if(!m){safeText(target,'p','skeleton-match',sports.updated_at?'No upcoming Championship fixture supplied for this season.':'Next fixture will appear once the match data service is connected.');return}
-  safeText(target,'div','fixture-matchdate',fixtureDate(m));const teams=el('div','teams');teams.append(teamLabel(m.home,m.home_crest||teamStanding(m,'home')?.crest));safeText(teams,'span','versus','VS');teams.append(teamLabel(m.away,m.away_crest||teamStanding(m,'away')?.crest));target.append(teams);safeText(target,'div','venue-line',m.competition||'EFL Championship')
+  safeText(target,'div','fixture-matchdate',fixtureDate(m));const teams=el('div','teams');teams.append(teamLabel(m.home,m.home_crest||teamStanding(m,'home')?.crest));safeText(teams,'span','versus','VS');teams.append(teamLabel(m.away,m.away_crest||teamStanding(m,'away')?.crest));target.append(teams);safeText(target,'div','venue-line',m.competition||'EFL Championship');appendDanishViewing(target,m)
 }
 function tablePanel(){const target=$('#standingsBody');target.replaceChildren();const rows=sports.standings||[];$('#standings-label').classList.toggle('connected',rows.length>0);$('#standings-label').textContent=rows.length?'UPDATED TABLE':'AWAITING DATA';if(!rows.length){const row=el('tr');const cell=safeText(row,'td','empty-cell','The current league table will load once the free football API is configured.');cell.colSpan=5;target.append(row);return}
   for(const r of rows){const tr=el('tr',/wrexham/i.test(r.team)?'wrexham-row':'');for(const k of ['position','team','played','goal_difference','points']){const cell=safeText(tr,'td','',k==='team'?'':r[k]??'—');if(k==='team')cell.append(teamLabel(r.team,r.crest))}target.append(tr)}
