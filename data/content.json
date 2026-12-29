@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:37:43+00:00",
+  "updated_at": "2026-12-29T12:21:08+00:00",
   "news": [
     {
       "id": "cc2f34ac8bf41e73f233b1",
@@ -144,18 +144,14 @@
       "source": "BBC Welsh Football",
       "published": "2026-12-08T04:41:26+00:00",
       "category": "Players"
-    },
-    {
-      "id": "ad9b4f7510d58e5f08d981",
-      "title": "Adran Premier: TNS beat Cardiff late on & Wrexham hit 11",
-      "summary": "TNS come back to beat Cardiff City in a seven-goal thriller as leaders Wrexham put 11 past Cardiff Met.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqz0ke4j493yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-12-06T17:11:57+00:00",
-      "category": "Club"
     }
   ],
   "videos": [
+    {
+      "video_id": "nPVrvYbV8pk",
+      "title": "PRESS CONFERENCE | Anthony Patterson ahead of Blackburn Rovers",
+      "published": "2026-12-29T10:00:20+00:00"
+    },
     {
       "video_id": "aN9ixFq2DOA",
       "title": "PRESS CONFERENCE | David Jones ahead of Blackburn Rovers",
@@ -225,19 +221,14 @@
       "video_id": "drl3I_Zgrps",
       "title": "Y CHWIBAN TERFYNOL | Wrecsam yn erbyn QPR",
       "published": "2026-12-19T19:02:55+00:00"
-    },
-    {
-      "video_id": "Uf4RzcRFn1U",
-      "title": "INTERVIEW | Kieffer Moore after Queens Park Rangers",
-      "published": "2026-12-19T18:34:19+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (6 relevant items)",
+    "BBC Welsh Football": "OK (5 relevant items)",
     "BBC Sport Championship": "OK (3 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
-    "Wrexham AFC YouTube": "Unavailable during this update"
+    "Wrexham AFC YouTube": "OK (15 relevant items)"
   }
 }
