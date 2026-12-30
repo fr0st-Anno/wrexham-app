@@ -1,14 +1,32 @@
 {
-  "updated_at": "2026-12-29T20:25:38+00:00",
+  "updated_at": "2026-12-30T01:33:47+00:00",
   "news": [
     {
-      "id": "6faf0b1d0d2866589e3e64",
-      "title": "Gudjohnsen fires Blackburn past Wrexham",
-      "summary": "Andri Gudjohnsen put Wrexham to the sword once again as Blackburn ended a five-match winless run with a 1-0 Sky Bet Championship victory that halted the Red Dragons' play-off charge.",
-      "url": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/report/560785",
-      "source": "Sky Sports",
-      "published": "2026-12-29T19:45:00+00:00",
+      "id": "50f095fe3203fceb70746d",
+      "title": "We did not need to lose our cool - Parkinson",
+      "summary": "Phil Parkinson is disappointed that Wrexham lost their cool in a narrow 1-0 defeat to Blackburn Rovers that ends their six-game home unbeaten run.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwpnj72r0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-29T22:32:16+00:00",
       "category": "Matches"
+    },
+    {
+      "id": "e44b77593519fd6973c52a",
+      "title": "Wrexham didn't need to lose our cool - Parkinson on Blackburn defeat",
+      "summary": "Phil Parkinson is disappointed that Wrexham lost their cool in a narrow 1-0 defeat to Blackburn Rovers that ends their six-game home unbeaten run.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwpnj72r0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published": "2026-12-29T22:32:16+00:00",
+      "category": "Matches"
+    },
+    {
+      "id": "12a39efd51f2dc043e90f0",
+      "title": "'A phenomenal career' - Republic of Ireland stalwart McClean retires",
+      "summary": "McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.",
+      "url": "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "published": "2026-12-29T20:36:54+00:00",
+      "category": "Club"
     },
     {
       "id": "cc2f34ac8bf41e73f233b1",
@@ -148,14 +166,29 @@
   ],
   "videos": [
     {
-      "video_id": "z4D2eWQgA3s",
-      "title": "HOT TAKE | Wrexham v Blackburn Rovers",
-      "published": "2026-12-29T20:04:09+00:00"
+      "video_id": "Xxd8rBx9UUU",
+      "title": "HIGHLIGHTS | Wrexham AFC vs Blackburn Rovers",
+      "published": "2026-12-30T00:00:27+00:00"
+    },
+    {
+      "video_id": "4ob6btWvSR8",
+      "title": "INTERVIEW | George Thomason after Blackburn Rovers",
+      "published": "2026-12-29T21:55:07+00:00"
+    },
+    {
+      "video_id": "QGyfepQxXRQ",
+      "title": "INTERVIEW | Phil Parkinson after Blackburn Rovers",
+      "published": "2026-12-29T21:12:09+00:00"
     },
     {
       "video_id": "P0oFNGJ4GJg",
       "title": "Wrexham Match Day Live - Wrexham vs Blackburn Rovers",
-      "published": "2026-07-15T12:13:56+00:00"
+      "published": "2026-12-29T20:49:30+00:00"
+    },
+    {
+      "video_id": "z4D2eWQgA3s",
+      "title": "HOT TAKE | Wrexham v Blackburn Rovers",
+      "published": "2026-12-29T20:04:09+00:00"
     },
     {
       "video_id": "nPVrvYbV8pk",
@@ -206,29 +239,14 @@
       "video_id": "GPGvsRYHCYU",
       "title": "Be A Part Of The Story | Become a Wrexham AFC Club Member now",
       "published": "2026-12-24T09:30:32+00:00"
-    },
-    {
-      "video_id": "elN2lT9r034",
-      "title": "TRIPLE A | Wrexham AFC vs Queens Park Rangers",
-      "published": "2026-12-21T18:59:23+00:00"
-    },
-    {
-      "video_id": "u72q1_Vqxj0",
-      "title": "HIGHLIGHTS | Swansea City vs Wrexham AFC Women",
-      "published": "2026-12-20T18:13:23+00:00"
-    },
-    {
-      "video_id": "F1xcib5C76Y",
-      "title": "HiOT TAKE | Swansea City v Wrexham",
-      "published": "2026-12-20T16:01:38+00:00"
     }
   ],
   "sources": {
-    "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (4 relevant items)",
-    "BBC Sport Championship": "OK (3 relevant items)",
-    "BBC Sport": "OK (0 relevant items)",
-    "Sky Sports": "OK (1 relevant items)",
+    "Wrexham Reds": "Unavailable during this update",
+    "BBC Welsh Football": "OK (5 relevant items)",
+    "BBC Sport Championship": "OK (1 relevant items)",
+    "BBC Sport": "OK (2 relevant items)",
+    "Sky Sports": "OK (0 relevant items)",
     "Wrexham AFC YouTube": "OK (15 relevant items)"
   }
 }
