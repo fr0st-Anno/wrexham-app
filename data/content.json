@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:02:13+00:00",
+  "updated_at": "2026-12-31T10:38:40+00:00",
   "news": [
     {
       "id": "50f095fe3203fceb70746d",
@@ -126,18 +126,14 @@
       "source": "Wrexham Reds",
       "published": "2026-12-08T07:00:00+00:00",
       "category": "Club"
-    },
-    {
-      "id": "06eb0ca9c0d8e45774bbd5",
-      "title": "Wrexham's back-to-basics defensive revival",
-      "summary": "Wrexham boss Phil Parkinson and midfielder George Dobson feel the club's back-to-basics defensive approach has led to their improved Championship form.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwdr1m2e5rm5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-12-08T04:41:26+00:00",
-      "category": "Players"
     }
   ],
   "videos": [
+    {
+      "video_id": "gCpKKiIsAOk",
+      "title": "TRIPLE A | Wrexham AFC vs Blackburn Rovers",
+      "published": "2026-12-31T10:09:39+00:00"
+    },
     {
       "video_id": "Xxd8rBx9UUU",
       "title": "HIGHLIGHTS | Wrexham AFC vs Blackburn Rovers",
@@ -207,16 +203,11 @@
       "video_id": "eAppBtfjyGE",
       "title": "PRESS CONFERENCE | Phil Parkinson ahead of Stoke City",
       "published": "2026-12-24T15:37:26+00:00"
-    },
-    {
-      "video_id": "GPGvsRYHCYU",
-      "title": "Be A Part Of The Story | Become a Wrexham AFC Club Member now",
-      "published": "2026-12-24T09:30:32+00:00"
     }
   ],
   "sources": {
-    "Wrexham Reds": "Unavailable during this update",
-    "BBC Welsh Football": "OK (5 relevant items)",
+    "Wrexham Reds": "OK (10 relevant items)",
+    "BBC Welsh Football": "OK (4 relevant items)",
     "BBC Sport Championship": "OK (0 relevant items)",
     "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
