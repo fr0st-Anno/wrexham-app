@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-31T10:38:40+00:00",
+  "updated_at": "2026-12-31T18:37:58+00:00",
   "news": [
+    {
+      "id": "1ce02bce74ab87df7ff7bc",
+      "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
+      "summary": "\"We're in a good groove at the moment,\" replied Phil Parkinson when questioned about Wrexham's recent upturn. \"It's like any manager in this division, you're looking for consistency.\"",
+      "url": "https://www.skysports.com/football/news/11095/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
+      "source": "Sky Sports",
+      "published": "2026-12-31T17:00:00+00:00",
+      "category": "Transfers"
+    },
+    {
+      "id": "3aa7a2f61200f7921b5c27",
+      "title": "Wrexham seeking to end 44-year wait against Bolton",
+      "summary": "Phil Parkinson knows Wrexham must end a 44-year wait for a league goal against Bolton Wanderers if they are to start 2027 on the right note.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxzdd3g3ng7lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-31T14:39:12+00:00",
+      "category": "Club"
+    },
+    {
+      "id": "b7d29e252bf5fdd193c116",
+      "title": "Parkinson set for LMA Hall of Fame 1,000 Club",
+      "summary": "Wrexham's Phil Parkinson is to be inducted into the League Managers Association Hall of Fame 1,000 Club after Friday's game against Bolton.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxx1g2vnedo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-31T12:12:49+00:00",
+      "category": "Club"
+    },
     {
       "id": "50f095fe3203fceb70746d",
       "title": "We did not need to lose our cool - Parkinson",
@@ -27,15 +54,6 @@
       "source": "BBC Welsh Football",
       "published": "2026-12-26T18:01:35+00:00",
       "category": "Club"
-    },
-    {
-      "id": "e2779273551779a3b1a882",
-      "title": "Parkinson welcomes Keillor-Dunn's Wrexham return",
-      "summary": "Wrexham boss Phil Parkinson says forward Davis Keillor-Dunn will go straight into the squad when he returns from his loan spell at Sheffield Wednesday.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx22l76rg43o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-12-24T14:47:59+00:00",
-      "category": "Players"
     },
     {
       "id": "4e188c61bda6b6b294740d",
@@ -130,6 +148,11 @@
   ],
   "videos": [
     {
+      "video_id": "Dk-n9mSSAyU",
+      "title": "PRESS CONFERENCE | Phil Parkinson ahead of Bolton Wanderers",
+      "published": "2026-12-31T15:12:47+00:00"
+    },
+    {
       "video_id": "gCpKKiIsAOk",
       "title": "TRIPLE A | Wrexham AFC vs Blackburn Rovers",
       "published": "2026-12-31T10:09:39+00:00"
@@ -198,19 +221,14 @@
       "video_id": "-RLRQuNsC5Q",
       "title": "PRESS CONFERENCE | Jacques Ekomié ahead of Stoke City",
       "published": "2026-12-26T08:47:53+00:00"
-    },
-    {
-      "video_id": "eAppBtfjyGE",
-      "title": "PRESS CONFERENCE | Phil Parkinson ahead of Stoke City",
-      "published": "2026-12-24T15:37:26+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
-    "BBC Welsh Football": "OK (4 relevant items)",
+    "BBC Welsh Football": "OK (5 relevant items)",
     "BBC Sport Championship": "OK (0 relevant items)",
-    "BBC Sport": "OK (0 relevant items)",
-    "Sky Sports": "OK (0 relevant items)",
+    "BBC Sport": "OK (1 relevant items)",
+    "Sky Sports": "OK (1 relevant items)",
     "Wrexham AFC YouTube": "OK (15 relevant items)"
   }
 }
