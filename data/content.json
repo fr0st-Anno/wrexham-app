@@ -1,6 +1,15 @@
 {
-  "updated_at": "2027-01-01T07:35:38+00:00",
+  "updated_at": "2027-01-01T16:03:17+00:00",
   "news": [
+    {
+      "id": "ff52ecec5e44ee9c93863a",
+      "title": "The key player who never gets Wrexham headlines",
+      "summary": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2027-01-01T08:25:39+00:00",
+      "category": "Players"
+    },
     {
       "id": "194f84e6c91baeeebc7ffe",
       "title": "Wrexham's black football pioneer Stacey dies aged 82",
@@ -17,24 +26,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "published": "2026-12-31T19:48:17+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "1ce02bce74ab87df7ff7bc",
-      "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
-      "summary": "\"We're in a good groove at the moment,\" replied Phil Parkinson when questioned about Wrexham's recent upturn. \"It's like any manager in this division, you're looking for consistency.\"",
-      "url": "https://www.skysports.com/football/news/11095/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
-      "source": "Sky Sports",
-      "published": "2026-12-31T17:00:00+00:00",
-      "category": "Transfers"
-    },
-    {
-      "id": "3aa7a2f61200f7921b5c27",
-      "title": "Wrexham seeking to end 44-year wait against Bolton",
-      "summary": "Phil Parkinson knows Wrexham must end a 44-year wait for a league goal against Bolton Wanderers if they are to start 2027 on the right note.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxzdd3g3ng7lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-12-31T14:39:12+00:00",
       "category": "Club"
     },
     {
@@ -157,6 +148,16 @@
   ],
   "videos": [
     {
+      "video_id": "Wa4uAKUfCNQ",
+      "title": "Wrexham Match Day Live - Wrexham AFC vs Bolton Wanderers",
+      "published": "2026-09-11T09:08:17+00:00"
+    },
+    {
+      "video_id": "yLtwneP7caY",
+      "title": "PRESS CONFERENCE | Ben Whiteman ahead of Bolton Wanderers",
+      "published": "2027-01-01T09:00:01+00:00"
+    },
+    {
       "video_id": "Dk-n9mSSAyU",
       "title": "PRESS CONFERENCE | Phil Parkinson ahead of Bolton Wanderers",
       "published": "2026-12-31T15:12:47+00:00"
@@ -220,24 +221,14 @@
       "video_id": "wl5OJF8zVCI",
       "title": "INTERVIEW | Phil Parkinson after Stoke City",
       "published": "2026-12-26T18:07:25+00:00"
-    },
-    {
-      "video_id": "0Y42j_mAn5g",
-      "title": "HOT TAKE | Stoke City v Wrexham",
-      "published": "2026-12-26T17:14:39+00:00"
-    },
-    {
-      "video_id": "-RLRQuNsC5Q",
-      "title": "PRESS CONFERENCE | Jacques Ekomié ahead of Stoke City",
-      "published": "2026-12-26T08:47:53+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
     "BBC Welsh Football": "OK (5 relevant items)",
     "BBC Sport Championship": "OK (0 relevant items)",
-    "BBC Sport": "OK (2 relevant items)",
-    "Sky Sports": "OK (1 relevant items)",
-    "Wrexham AFC YouTube": "Unavailable during this update"
+    "BBC Sport": "OK (3 relevant items)",
+    "Sky Sports": "OK (0 relevant items)",
+    "Wrexham AFC YouTube": "OK (15 relevant items)"
   }
 }
