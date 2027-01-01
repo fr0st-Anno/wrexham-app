@@ -1,6 +1,15 @@
 {
-  "updated_at": "2027-01-01T16:03:17+00:00",
+  "updated_at": "2027-01-01T22:12:18+00:00",
   "news": [
+    {
+      "id": "896b5359b2b61333ccea16",
+      "title": "Forward struggles caught up with Wrexham - Parkinson",
+      "summary": "Phil Parkinson rues the lack of forward options Wrexham currently have available after his side started 2027 with a loss to Bolton Wanderers.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck8dd1gmpqmlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2027-01-01T18:20:33+00:00",
+      "category": "Club"
+    },
     {
       "id": "ff52ecec5e44ee9c93863a",
       "title": "The key player who never gets Wrexham headlines",
@@ -29,6 +38,15 @@
       "category": "Club"
     },
     {
+      "id": "3aa7a2f61200f7921b5c27",
+      "title": "Wrexham seeking to end 44-year wait against Bolton",
+      "summary": "Phil Parkinson knows Wrexham must end a 44-year wait for a league goal against Bolton Wanderers if they are to start 2027 on the right note.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxzdd3g3ng7lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Welsh Football",
+      "published": "2026-12-31T14:39:12+00:00",
+      "category": "Club"
+    },
+    {
       "id": "b7d29e252bf5fdd193c116",
       "title": "Parkinson set for LMA Hall of Fame 1,000 Club",
       "summary": "Wrexham's Phil Parkinson is to be inducted into the League Managers Association Hall of Fame 1,000 Club after Friday's game against Bolton.",
@@ -36,24 +54,6 @@
       "source": "BBC Welsh Football",
       "published": "2026-12-31T12:12:49+00:00",
       "category": "Club"
-    },
-    {
-      "id": "50f095fe3203fceb70746d",
-      "title": "We did not need to lose our cool - Parkinson",
-      "summary": "Phil Parkinson is disappointed that Wrexham lost their cool in a narrow 1-0 defeat to Blackburn Rovers that ends their six-game home unbeaten run.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwpnj72r0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-12-29T22:32:16+00:00",
-      "category": "Matches"
-    },
-    {
-      "id": "cc2f34ac8bf41e73f233b1",
-      "title": "Wrexham lucky to have key duo at club - Jones",
-      "summary": "Wrexham first-team coach David Jones lauds the experience of sporting director Steve Nickson and interim CEO Shaun Harvey ahead of the January transfer window.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5vggm0v8jk4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Welsh Football",
-      "published": "2026-12-28T14:55:34+00:00",
-      "category": "Transfers"
     },
     {
       "id": "4e188c61bda6b6b294740d",
@@ -150,7 +150,22 @@
     {
       "video_id": "Wa4uAKUfCNQ",
       "title": "Wrexham Match Day Live - Wrexham AFC vs Bolton Wanderers",
-      "published": "2026-09-11T09:08:17+00:00"
+      "published": "2027-01-01T18:56:17+00:00"
+    },
+    {
+      "video_id": "5_fV5wAUVOY",
+      "title": "INTERVIEW | Phil Parkinson after Bolton Wanderers",
+      "published": "2027-01-01T18:14:09+00:00"
+    },
+    {
+      "video_id": "1os_JQFU_Sw",
+      "title": "Y CHWIBAN TERFYNOL | Wrecsam yn erbyn Bolton Wanderers",
+      "published": "2027-01-01T17:37:52+00:00"
+    },
+    {
+      "video_id": "edQ_TheFzIs",
+      "title": "HOT TAKE | Wrexham vs Bolton Wanderers",
+      "published": "2027-01-01T17:13:24+00:00"
     },
     {
       "video_id": "yLtwneP7caY",
@@ -206,28 +221,13 @@
       "video_id": "W-0tnRXxlSs",
       "title": "TRIPLE A | Stoke City vs Wrexham AFC",
       "published": "2026-12-27T21:34:22+00:00"
-    },
-    {
-      "video_id": "mwwhCtEfmts",
-      "title": "HIGHLIGHTS | Stoke City vs Wrexham AFC",
-      "published": "2026-12-27T00:00:32+00:00"
-    },
-    {
-      "video_id": "C7qsJUyjuso",
-      "title": "INTERVIEW | Nathan Broadhead after Stoke City",
-      "published": "2026-12-26T18:07:30+00:00"
-    },
-    {
-      "video_id": "wl5OJF8zVCI",
-      "title": "INTERVIEW | Phil Parkinson after Stoke City",
-      "published": "2026-12-26T18:07:25+00:00"
     }
   ],
   "sources": {
     "Wrexham Reds": "OK (10 relevant items)",
     "BBC Welsh Football": "OK (5 relevant items)",
     "BBC Sport Championship": "OK (0 relevant items)",
-    "BBC Sport": "OK (3 relevant items)",
+    "BBC Sport": "OK (2 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
     "Wrexham AFC YouTube": "OK (15 relevant items)"
   }
