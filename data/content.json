@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:54:26+00:00",
+  "updated_at": "2027-01-02T10:11:48+00:00",
   "news": [
     {
       "id": "896b5359b2b61333ccea16",
@@ -25,15 +25,6 @@
       "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Welsh Football",
-      "published": "2026-12-31T19:48:17+00:00",
-      "category": "Club"
-    },
-    {
-      "id": "4aaae411ec1aed32858424",
-      "title": "Black football pioneer Stacey dies aged 82",
-      "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
       "published": "2026-12-31T19:48:17+00:00",
       "category": "Club"
     },
@@ -148,6 +139,11 @@
   ],
   "videos": [
     {
+      "video_id": "xqG_TpQMmW8",
+      "title": "HIGHLIGHTS | Wrexham AFC vs Bolton Wanderers",
+      "published": "2027-01-02T00:00:02+00:00"
+    },
+    {
       "video_id": "Wa4uAKUfCNQ",
       "title": "Wrexham Match Day Live - Wrexham AFC vs Bolton Wanderers",
       "published": "2027-01-01T18:56:17+00:00"
@@ -216,19 +212,14 @@
       "video_id": "aN9ixFq2DOA",
       "title": "PRESS CONFERENCE | David Jones ahead of Blackburn Rovers",
       "published": "2026-12-28T16:06:01+00:00"
-    },
-    {
-      "video_id": "W-0tnRXxlSs",
-      "title": "TRIPLE A | Stoke City vs Wrexham AFC",
-      "published": "2026-12-27T21:34:22+00:00"
     }
   ],
   "sources": {
-    "Wrexham Reds": "Unavailable during this update",
+    "Wrexham Reds": "OK (10 relevant items)",
     "BBC Welsh Football": "OK (5 relevant items)",
     "BBC Sport Championship": "OK (0 relevant items)",
-    "BBC Sport": "OK (1 relevant items)",
+    "BBC Sport": "OK (0 relevant items)",
     "Sky Sports": "OK (0 relevant items)",
-    "Wrexham AFC YouTube": "Unavailable during this update"
+    "Wrexham AFC YouTube": "OK (15 relevant items)"
   }
 }
